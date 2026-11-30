@@ -8,12 +8,15 @@
     <?php wp_head(); ?>
 </head>
 
-<body <?php body_class( ! empty( $args['know_how'] ) ? 'know-how-page' : '' ); ?>>
+<body <?php body_class( ! empty( $args['welcome_design'] ) ? 'welcome-page' : ( ! empty( $args['know_how'] ) ? 'know-how-page' : '' ) ); ?>>
 <?php wp_body_open(); ?>
+<?php if ( ! empty( $args['know_how'] ) || ! empty( $args['welcome_design'] ) ) : ?>
+  <a class="project-skip-link visually-hidden-focusable" href="#main"><?php esc_html_e( 'Skip to content', 'textdomaintomodify' ); ?></a>
+<?php endif; ?>
 <div id="page" class="site">
 
-  <?php if ( ! empty( $args['know_how'] ) ) : ?>
-    <?php get_template_part( 'template-parts/components/know-how-nav' ); ?>
+  <?php if ( ! empty( $args['know_how'] ) || ! empty( $args['welcome_design'] ) ) : ?>
+    <?php get_template_part( 'template-parts/components/know-how-nav', null, ['active' => ! empty( $args['welcome_design'] ) ? 'home' : 'know-how'] ); ?>
   <?php else : ?>
   <header id="masthead" class="site-header">
     <div class="site-branding">

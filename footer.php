@@ -1,8 +1,8 @@
 
   </div><!-- #content -->
 
-  <?php if ( ! empty( $args['know_how'] ) ) : ?>
-    <?php get_template_part( 'template-parts/components/know-how-footer' ); ?>
+  <?php if ( ! empty( $args['know_how'] ) || ! empty( $args['welcome_design'] ) ) : ?>
+    <?php get_template_part( 'template-parts/components/know-how-footer', null, $args ); ?>
   <?php else : ?>
   <footer id="colophon" class="site-footer">
     <div class="footer-content container-lg">

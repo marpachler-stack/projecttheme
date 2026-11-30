@@ -1704,6 +1704,141 @@
                     "acfe_flexible_settings_size": false,
                     "acfe_flexible_modal_edit_size": false
                 },
+                "layout_know_how_section": {
+                    "key": "layout_know_how_section",
+                    "name": "know_how_section",
+                    "label": "Know How – Abschnitt",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_khs_variant",
+                            "name": "variant",
+                            "label": "Darstellung",
+                            "type": "select",
+                            "choices": {
+                                "intro": "Einstieg",
+                                "classes": "Classes",
+                                "races": "Races",
+                                "combat": "Combat",
+                                "roleplay": "Roleplay"
+                            },
+                            "default_value": "intro",
+                            "required": 1
+                        },
+                        {
+                            "key": "field_khs_heading",
+                            "name": "heading",
+                            "label": "Überschrift",
+                            "type": "text",
+                            "required": 1
+                        },
+                        {
+                            "key": "field_khs_text",
+                            "name": "text",
+                            "label": "Text",
+                            "type": "wysiwyg",
+                            "tabs": "all",
+                            "media_upload": 0,
+                            "delay": 1
+                        },
+                        {
+                            "key": "field_khs_reminder",
+                            "name": "reminder",
+                            "label": "Merkkasten",
+                            "type": "wysiwyg",
+                            "tabs": "all",
+                            "media_upload": 0,
+                            "delay": 1,
+                            "conditional_logic": [
+                                [
+                                    {
+                                        "field": "field_khs_variant",
+                                        "operator": "==",
+                                        "value": "combat"
+                                    }
+                                ]
+                            ]
+                        },
+                        {
+                            "key": "field_khs_image_1",
+                            "name": "image_1",
+                            "label": "Bild 1",
+                            "type": "image",
+                            "return_format": "id",
+                            "preview_size": "medium",
+                            "library": "all",
+                            "conditional_logic": 0
+                        },
+                        {
+                            "key": "field_khs_image_2",
+                            "name": "image_2",
+                            "label": "Bild 2",
+                            "type": "image",
+                            "return_format": "id",
+                            "preview_size": "medium",
+                            "library": "all",
+                            "conditional_logic": [
+                                [
+                                    {
+                                        "field": "field_khs_variant",
+                                        "operator": "==",
+                                        "value": "intro"
+                                    }
+                                ],
+                                [
+                                    {
+                                        "field": "field_khs_variant",
+                                        "operator": "==",
+                                        "value": "races"
+                                    }
+                                ]
+                            ]
+                        },
+                        {
+                            "key": "field_khs_image_3",
+                            "name": "image_3",
+                            "label": "Bild 3",
+                            "type": "image",
+                            "return_format": "id",
+                            "preview_size": "medium",
+                            "library": "all",
+                            "conditional_logic": [
+                                [
+                                    {
+                                        "field": "field_khs_variant",
+                                        "operator": "==",
+                                        "value": "intro"
+                                    }
+                                ]
+                            ]
+                        },
+                        {
+                            "key": "field_khs_links_heading",
+                            "name": "links_heading",
+                            "label": "Überschrift der Links",
+                            "type": "text",
+                            "default_value": "Links"
+                        },
+                        {
+                            "key": "field_khs_resources",
+                            "name": "resources",
+                            "label": "Ressourcenlinks",
+                            "type": "repeater",
+                            "layout": "table",
+                            "button_label": "Link hinzufügen",
+                            "sub_fields": [
+                                {
+                                    "key": "field_khs_link",
+                                    "name": "link",
+                                    "label": "Link",
+                                    "type": "link",
+                                    "return_format": "array",
+                                    "required": 1
+                                }
+                            ]
+                        }
+                    ]
+                },
                 "layout_homepage_desktop": {
                     "key": "layout_homepage_desktop",
                     "name": "homepage_desktop",
@@ -1754,7 +1889,7 @@
                         },
                         {
                             "key": "field_homepage_desktop_key_image",
-                            "label": "Key Image",
+                            "label": "Dragon Emblem",
                             "name": "key_image",
                             "aria-label": "",
                             "type": "image",
@@ -1807,6 +1942,87 @@
                             "mime_types": "",
                             "allow_in_bindings": 0,
                             "preview_size": "medium"
+                        },
+                        {
+                            "key": "field_homepage_desktop_know_how_icon",
+                            "label": "Know How Icon",
+                            "name": "know_how_icon",
+                            "type": "image",
+                            "return_format": "id",
+                            "preview_size": "thumbnail",
+                            "library": "all",
+                            "wrapper": {
+                                "width": "33"
+                            }
+                        },
+                        {
+                            "key": "field_homepage_desktop_equipment_icon",
+                            "label": "Equipment Icon",
+                            "name": "equipment_icon",
+                            "type": "image",
+                            "return_format": "id",
+                            "preview_size": "thumbnail",
+                            "library": "all",
+                            "wrapper": {
+                                "width": "33"
+                            }
+                        },
+                        {
+                            "key": "field_homepage_desktop_inspiration_icon",
+                            "label": "Inspiration Icon",
+                            "name": "inspiration_icon",
+                            "type": "image",
+                            "return_format": "id",
+                            "preview_size": "thumbnail",
+                            "library": "all",
+                            "wrapper": {
+                                "width": "33"
+                            }
+                        },
+                        {
+                            "key": "field_homepage_desktop_parchment_image",
+                            "label": "Pergament",
+                            "name": "parchment_image",
+                            "type": "image",
+                            "return_format": "id",
+                            "preview_size": "medium",
+                            "library": "all"
+                        },
+                        {
+                            "key": "field_homepage_desktop_know_how_link",
+                            "label": "Know How – Link",
+                            "name": "know_how_link",
+                            "type": "link",
+                            "return_format": "array",
+                            "wrapper": {
+                                "width": "33"
+                            }
+                        },
+                        {
+                            "key": "field_homepage_desktop_equipment_link",
+                            "label": "Equipment – Link",
+                            "name": "equipment_link",
+                            "type": "link",
+                            "return_format": "array",
+                            "wrapper": {
+                                "width": "33"
+                            }
+                        },
+                        {
+                            "key": "field_homepage_desktop_inspiration_link",
+                            "label": "Inspiration – Link",
+                            "name": "inspiration_link",
+                            "type": "link",
+                            "return_format": "array",
+                            "wrapper": {
+                                "width": "33"
+                            }
+                        },
+                        {
+                            "key": "field_homepage_desktop_contact_email",
+                            "label": "Kontakt-E-Mail",
+                            "name": "contact_email",
+                            "type": "email"
                         }
                     ],
                     "min": "",
@@ -1973,5 +2189,5 @@
             "json"
         ]
     },
-    "modified": 1795527604
+    "modified": 1796056206
 }

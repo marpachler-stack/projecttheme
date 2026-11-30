@@ -10,6 +10,12 @@ if (!function_exists('have_rows') || !have_rows('page_modules')) {
 
 while (have_rows('page_modules')) : the_row();
 
+  switch (get_row_layout()) {
+    case 'know_how_section':
+      get_template_part('template-parts/flex/layout', 'know-how-section');
+      continue 2;
+  }
+
   // Section-Optionen 
   $opts = [
     'name'       => get_row_layout(),

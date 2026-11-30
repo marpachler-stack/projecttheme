@@ -4,6 +4,17 @@
  */
 
 $page_id = get_queried_object_id();
+if (function_exists('have_rows') && in_array('know_how_section', (array) get_post_meta($page_id, 'page_modules', true), true)) {
+  get_header(null, ['know_how' => true]);
+  ?>
+  <main id="main" class="know-how">
+    <?php get_template_part('templates/render', 'page-modules'); ?>
+  </main>
+  <?php
+  get_footer(null, ['know_how' => true]);
+  return;
+}
+
 $page_text = static function ($field) use ($page_id) {
   return (string) get_post_meta($page_id, 'know_how_' . $field, true);
 };

@@ -1,6 +1,16 @@
 <?php
 /** Template: Default Page */
-get_header(); ?>
+$page_args = [];
+if (is_page('about-us')) {
+  $page_id = get_queried_object_id();
+  $modules = (array) get_post_meta($page_id, 'page_modules', true);
+  $welcome_index = array_search('homepage_desktop', $modules, true);
+  if (false !== $welcome_index) {
+    $page_args['welcome_design'] = true;
+    $page_args['contact_email'] = get_post_meta($page_id, 'page_modules_' . $welcome_index . '_contact_email', true);
+  }
+}
+get_header(null, $page_args); ?>
 
 <main id="main" class="site-main">
   <?php
@@ -22,4 +32,4 @@ get_header(); ?>
   ?>
 </main>
 
-<?php get_footer(); ?>
+<?php get_footer(null, $page_args); ?>

@@ -1,4 +1,5 @@
 <?php
+$contact_email = sanitize_email($args['contact_email'] ?? 'marie.pachler@gmail.com');
 $social_icons = [
   'instagram' => 'Instagram',
   'twitch' => 'Twitch',
@@ -22,7 +23,9 @@ if (! empty($footer_menus['menu-footer'])) {
 }
 ?>
 <footer id="colophon" class="know-how-footer">
-  <a class="know-how-email" href="mailto:marie.pachler@gmail.com">marie.pachler@gmail.com</a>
+  <?php if ($contact_email) : ?>
+    <a class="know-how-email" href="<?php echo esc_url('mailto:' . $contact_email); ?>"><?php echo esc_html($contact_email); ?></a>
+  <?php endif; ?>
   <a class="know-how-footer-home" href="<?php echo esc_url(home_url('/')); ?>">
     <img src="<?php echo esc_url(get_theme_file_uri('/assets/images/know-how/footer-mark.png')); ?>" alt="Home">
   </a>
