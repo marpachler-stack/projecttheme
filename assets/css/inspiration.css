@@ -3,13 +3,19 @@
 }
 
 .inspiration-page #page {
+  container-type: inline-size;
+}
+
+.inspiration-page :is(#content, .know-how-header nav, #colophon) {
   max-width: 1440px;
   margin-inline: auto;
+}
+
+.inspiration-page #content {
+  min-height: 0;
   container-type: inline-size;
   overflow: clip;
 }
-
-.inspiration-page #content { min-height: 0; }
 
 .inspiration-page .know-how-header,
 .inspiration-page #colophon {
@@ -366,17 +372,17 @@
 
 @media (min-width: 768px) {
   .inspiration-page .know-how-header nav {
-    min-height: 10.97cqw;
-    padding-inline: 3.2%;
+    min-height: min(10.97cqw, 158px);
+    padding-inline: min(3.2%, 46px);
   }
 
-  .inspiration-nav-icon--home { --icon-width: 9.23cqw; }
-  .inspiration-nav-icon--know-how { --icon-width: 9.93cqw; }
-  .inspiration-nav-icon--equipment { --icon-width: 6.53cqw; }
-  .inspiration-nav-icon--inspiration { --icon-width: 7.5cqw; }
-  .inspiration-page #colophon { min-height: 6.875cqw; }
+  .inspiration-nav-icon--home { --icon-width: min(9.23cqw, 133px); }
+  .inspiration-nav-icon--know-how { --icon-width: min(9.93cqw, 143px); }
+  .inspiration-nav-icon--equipment { --icon-width: min(6.53cqw, 94px); }
+  .inspiration-nav-icon--inspiration { --icon-width: min(7.5cqw, 108px); }
+  .inspiration-page #colophon { min-height: min(6.875cqw, 99px); }
   .inspiration-page #colophon .know-how-social { gap: min(1cqw, 12px); }
-  .inspiration-page #colophon .know-how-social img { width: 5cqw; }
+  .inspiration-page #colophon .know-how-social img { width: min(5cqw, 72px); }
 
   .inspiration-section {
     padding: 3.6cqw 0 5cqw;
