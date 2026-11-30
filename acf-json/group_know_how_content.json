@@ -1,0 +1,248 @@
+{
+  "key": "group_know_how_content",
+  "title": "Know How – Texte",
+  "fields": [
+    {
+      "key": "field_know_how_tab_intro",
+      "label": "Einstieg",
+      "type": "tab",
+      "placement": "top"
+    },
+    {
+      "key": "field_know_how_intro_heading",
+      "name": "know_how_intro_heading",
+      "label": "Überschrift",
+      "type": "text",
+      "required": 1
+    },
+    {
+      "key": "field_know_how_intro_text",
+      "name": "know_how_intro_text",
+      "label": "Text",
+      "type": "wysiwyg",
+      "tabs": "all",
+      "toolbar": "full",
+      "media_upload": 0,
+      "delay": 1
+    },
+    {
+      "key": "field_know_how_intro_resources",
+      "name": "know_how_intro_resources",
+      "label": "Ressourcenlinks",
+      "type": "repeater",
+      "layout": "table",
+      "button_label": "Link hinzufügen",
+      "sub_fields": [
+        {
+          "label": "Ressourcenlink",
+          "name": "link",
+          "key": "field_know_how_intro_resource_link",
+          "type": "link",
+          "return_format": "array",
+          "required": 1
+        }
+      ]
+    },
+    {
+      "key": "field_know_how_tab_classes",
+      "label": "Classes",
+      "type": "tab",
+      "placement": "top"
+    },
+    {
+      "key": "field_know_how_classes_heading",
+      "name": "know_how_classes_heading",
+      "label": "Überschrift",
+      "type": "text",
+      "required": 1
+    },
+    {
+      "key": "field_know_how_classes_text",
+      "name": "know_how_classes_text",
+      "label": "Text",
+      "type": "wysiwyg",
+      "tabs": "all",
+      "toolbar": "full",
+      "media_upload": 0,
+      "delay": 1
+    },
+    {
+      "key": "field_know_how_classes_resources",
+      "name": "know_how_classes_resources",
+      "label": "Ressourcenlinks",
+      "type": "repeater",
+      "layout": "table",
+      "button_label": "Link hinzufügen",
+      "sub_fields": [
+        {
+          "label": "Ressourcenlink",
+          "name": "link",
+          "key": "field_know_how_classes_resource_link",
+          "type": "link",
+          "return_format": "array",
+          "required": 1
+        }
+      ]
+    },
+    {
+      "key": "field_know_how_tab_races",
+      "label": "Races",
+      "type": "tab",
+      "placement": "top"
+    },
+    {
+      "key": "field_know_how_races_heading",
+      "name": "know_how_races_heading",
+      "label": "Überschrift",
+      "type": "text",
+      "required": 1
+    },
+    {
+      "key": "field_know_how_races_text",
+      "name": "know_how_races_text",
+      "label": "Text",
+      "type": "wysiwyg",
+      "tabs": "all",
+      "toolbar": "full",
+      "media_upload": 0,
+      "delay": 1
+    },
+    {
+      "key": "field_know_how_races_resources",
+      "name": "know_how_races_resources",
+      "label": "Ressourcenlinks",
+      "type": "repeater",
+      "layout": "table",
+      "button_label": "Link hinzufügen",
+      "sub_fields": [
+        {
+          "label": "Ressourcenlink",
+          "name": "link",
+          "key": "field_know_how_races_resource_link",
+          "type": "link",
+          "return_format": "array",
+          "required": 1
+        }
+      ]
+    },
+    {
+      "key": "field_know_how_tab_combat",
+      "label": "Combat",
+      "type": "tab",
+      "placement": "top"
+    },
+    {
+      "key": "field_know_how_combat_heading",
+      "name": "know_how_combat_heading",
+      "label": "Überschrift",
+      "type": "text",
+      "required": 1
+    },
+    {
+      "key": "field_know_how_combat_text",
+      "name": "know_how_combat_text",
+      "label": "Text",
+      "type": "wysiwyg",
+      "tabs": "all",
+      "toolbar": "full",
+      "media_upload": 0,
+      "delay": 1
+    },
+    {
+      "key": "field_know_how_combat_reminder",
+      "name": "know_how_combat_reminder",
+      "label": "Merkkasten",
+      "type": "wysiwyg",
+      "tabs": "all",
+      "toolbar": "full",
+      "media_upload": 0,
+      "delay": 1
+    },
+    {
+      "key": "field_know_how_combat_resources",
+      "name": "know_how_combat_resources",
+      "label": "Ressourcenlinks",
+      "type": "repeater",
+      "layout": "table",
+      "button_label": "Link hinzufügen",
+      "sub_fields": [
+        {
+          "label": "Ressourcenlink",
+          "name": "link",
+          "key": "field_know_how_combat_resource_link",
+          "type": "link",
+          "return_format": "array",
+          "required": 1
+        }
+      ]
+    },
+    {
+      "key": "field_know_how_tab_roleplay",
+      "label": "Roleplay",
+      "type": "tab",
+      "placement": "top"
+    },
+    {
+      "key": "field_know_how_roleplay_heading",
+      "name": "know_how_roleplay_heading",
+      "label": "Überschrift",
+      "type": "text",
+      "required": 1
+    },
+    {
+      "key": "field_know_how_roleplay_text",
+      "name": "know_how_roleplay_text",
+      "label": "Text",
+      "type": "wysiwyg",
+      "tabs": "all",
+      "toolbar": "full",
+      "media_upload": 0,
+      "delay": 1
+    },
+    {
+      "key": "field_know_how_roleplay_resources",
+      "name": "know_how_roleplay_resources",
+      "label": "Ressourcenlinks",
+      "type": "repeater",
+      "layout": "table",
+      "button_label": "Link hinzufügen",
+      "sub_fields": [
+        {
+          "label": "Ressourcenlink",
+          "name": "link",
+          "key": "field_know_how_roleplay_resource_link",
+          "type": "link",
+          "return_format": "array",
+          "required": 1
+        }
+      ]
+    },
+    {
+      "key": "field_know_how_tab_general",
+      "label": "Allgemein",
+      "type": "tab",
+      "placement": "top"
+    },
+    {
+      "key": "field_know_how_links_heading",
+      "name": "know_how_links_heading",
+      "label": "Überschrift der Linkbereiche",
+      "type": "text",
+      "required": 1
+    }
+  ],
+  "location": [
+    [
+      {
+        "param": "page_template",
+        "operator": "==",
+        "value": "page-know-how.php"
+      }
+    ]
+  ],
+  "menu_order": 0,
+  "position": "normal",
+  "style": "default",
+  "active": true,
+  "modified": 1796055307
+}
