@@ -1,9 +1,12 @@
 <?php
 /** Template: Default Page */
 $page_args = [];
+$page_id = get_queried_object_id();
+$modules = (array) get_post_meta($page_id, 'page_modules', true);
+if (is_page('startseite') && in_array('starting_page_desktop', $modules, true)) {
+  $page_args['starting_design'] = true;
+}
 if (is_page('about-us')) {
-  $page_id = get_queried_object_id();
-  $modules = (array) get_post_meta($page_id, 'page_modules', true);
   $welcome_index = array_search('homepage_desktop', $modules, true);
   if (false !== $welcome_index) {
     $page_args['welcome_design'] = true;

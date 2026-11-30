@@ -8,16 +8,24 @@
     <?php wp_head(); ?>
 </head>
 
-<body <?php body_class( ! empty( $args['welcome_design'] ) ? 'welcome-page' : ( ! empty( $args['know_how'] ) ? 'know-how-page' : '' ) ); ?>>
+<?php
+$design_classes = [];
+foreach (['welcome_design' => 'welcome-page', 'know_how' => 'know-how-page', 'starting_design' => 'starting-page'] as $argument => $class) {
+  if (!empty($args[$argument])) {
+    $design_classes[] = $class;
+  }
+}
+?>
+<body <?php body_class($design_classes); ?>>
 <?php wp_body_open(); ?>
-<?php if ( ! empty( $args['know_how'] ) || ! empty( $args['welcome_design'] ) ) : ?>
+<?php if ($design_classes) : ?>
   <a class="project-skip-link visually-hidden-focusable" href="#main"><?php esc_html_e( 'Skip to content', 'textdomaintomodify' ); ?></a>
 <?php endif; ?>
 <div id="page" class="site">
 
   <?php if ( ! empty( $args['know_how'] ) || ! empty( $args['welcome_design'] ) ) : ?>
     <?php get_template_part( 'template-parts/components/know-how-nav', null, ['active' => ! empty( $args['welcome_design'] ) ? 'home' : 'know-how'] ); ?>
-  <?php else : ?>
+  <?php elseif (empty($args['starting_design'])) : ?>
   <header id="masthead" class="site-header">
     <div class="site-branding">
       <?php get_template_part( 'template-parts/components/logo' ); ?>

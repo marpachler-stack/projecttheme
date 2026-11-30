@@ -1589,7 +1589,7 @@
                 "layout_starting_page_desktop": {
                     "key": "layout_starting_page_desktop",
                     "name": "starting_page_desktop",
-                    "label": "Starting Page/ Desktop",
+                    "label": "Starting Page",
                     "display": "block",
                     "sub_fields": [
                         {
@@ -1636,7 +1636,7 @@
                         },
                         {
                             "key": "field_starting_page_desktop_key_image",
-                            "label": "Key Image",
+                            "label": "Schlüsselbild (Desktop)",
                             "name": "key_image",
                             "aria-label": "",
                             "type": "image",
@@ -1689,6 +1689,31 @@
                             "mime_types": "",
                             "allow_in_bindings": 0,
                             "preview_size": "medium"
+                        },
+                        {
+                            "key": "field_starting_page_desktop_mobile_key_image",
+                            "label": "Schlüsselbild (mobil)",
+                            "name": "mobile_key_image",
+                            "type": "image",
+                            "return_format": "id",
+                            "preview_size": "medium",
+                            "library": "all"
+                        },
+                        {
+                            "key": "field_starting_page_desktop_parchment_image",
+                            "label": "Pergament",
+                            "name": "parchment_image",
+                            "type": "image",
+                            "return_format": "id",
+                            "preview_size": "medium",
+                            "library": "all"
+                        },
+                        {
+                            "key": "field_starting_page_desktop_key_link",
+                            "label": "Zielseite des Schlüssels",
+                            "name": "key_link",
+                            "type": "link",
+                            "return_format": "array"
                         }
                     ],
                     "min": "",
@@ -2189,5 +2214,5 @@
             "json"
         ]
     },
-    "modified": 1796056206
+    "modified": 1796056786
 }

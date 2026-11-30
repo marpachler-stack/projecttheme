@@ -111,8 +111,13 @@ add_filter( 'auto_theme_update_send_email', '__return_false' );
 
 // disable Gutenberg for all post types
 add_filter( 'use_block_editor_for_post_type', '__return_false' );
-/** Use the project's name for the two DnD pages. */
+/** Use the project's name for the DnD pages. */
 add_filter('document_title_parts', static function ($parts) {
+    if (is_page('startseite')) {
+        $parts['title'] = __('Unlock the world of DnD', 'textdomaintomodify');
+        unset($parts['tagline']);
+        return $parts;
+    }
     if (is_page(['about-us', 'know-how'])) {
         $parts['site'] = 'DnD';
     }
@@ -120,15 +125,18 @@ add_filter('document_title_parts', static function ($parts) {
 });
 
 add_action('wp_head', static function () {
-    if (!is_page(['about-us', 'know-how']) || defined('WPSEO_VERSION') || defined('RANK_MATH_VERSION')) {
+    if (!is_page(['about-us', 'know-how', 'startseite']) || defined('WPSEO_VERSION') || defined('RANK_MATH_VERSION')) {
         return;
     }
 
     $page_id = get_queried_object_id();
-    $layout = is_page('know-how') ? 'know_how_section' : 'homepage_desktop';
+    $layout = is_page('know-how') ? 'know_how_section' : (is_page('startseite') ? 'starting_page_desktop' : 'homepage_desktop');
     $modules = (array) get_post_meta($page_id, 'page_modules', true);
     $index = array_search($layout, $modules, true);
     $text = false !== $index ? get_post_meta($page_id, 'page_modules_' . $index . '_text', true) : '';
+    if (false !== $index && 'starting_page_desktop' === $layout) {
+        $text = get_post_meta($page_id, 'page_modules_' . $index . '_title', true) . ' ' . $text;
+    }
     if (!$text && 'know_how_section' === $layout) {
         $text = get_post_meta($page_id, 'know_how_intro_text', true);
     }
