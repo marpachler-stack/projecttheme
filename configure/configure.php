@@ -118,14 +118,14 @@ add_filter('document_title_parts', static function ($parts) {
         unset($parts['tagline']);
         return $parts;
     }
-    if (is_page(['about-us', 'know-how', 'equipment'])) {
+    if (is_page(['about-us', 'know-how', 'equipment', 'inspiration'])) {
         $parts['site'] = 'DnD';
     }
     return $parts;
 });
 
 add_action('wp_head', static function () {
-    if (!is_page(['about-us', 'know-how', 'startseite', 'equipment']) || defined('WPSEO_VERSION') || defined('RANK_MATH_VERSION')) {
+    if (!is_page(['about-us', 'know-how', 'startseite', 'equipment', 'inspiration']) || defined('WPSEO_VERSION') || defined('RANK_MATH_VERSION')) {
         return;
     }
 
@@ -135,10 +135,11 @@ add_action('wp_head', static function () {
         'startseite' => 'starting_page_desktop',
         'about-us' => 'homepage_desktop',
         'equipment' => 'equipment_section',
+        'inspiration' => 'inspiration_section',
     ][get_post_field('post_name', $page_id)];
     $modules = (array) get_post_meta($page_id, 'page_modules', true);
     $index = array_search($layout, $modules, true);
-    if ('equipment_section' === $layout) {
+    if (in_array($layout, ['equipment_section', 'inspiration_section'], true)) {
         foreach ($modules as $row => $module) {
             if ($layout === $module && 'intro' === get_post_meta($page_id, 'page_modules_' . $row . '_variant', true)) {
                 $index = $row;

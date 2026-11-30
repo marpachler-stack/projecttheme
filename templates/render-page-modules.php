@@ -11,6 +11,9 @@ if (!function_exists('have_rows') || !have_rows('page_modules')) {
 while (have_rows('page_modules')) : the_row();
 
   switch (get_row_layout()) {
+    case 'inspiration_section':
+      get_template_part('template-parts/flex/layout', 'inspiration-section');
+      continue 2;
     case 'equipment_section':
       get_template_part('template-parts/flex/layout', 'equipment-section');
       continue 2;

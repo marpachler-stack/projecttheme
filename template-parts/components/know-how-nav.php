@@ -11,10 +11,16 @@ $items = [
 <header id="masthead" class="know-how-header">
   <nav aria-label="Main navigation">
     <?php foreach ($items as [$label, $icon, $url]) : ?>
-      <a href="<?php echo esc_url($url); ?>"<?php if ($active === $icon) echo ' aria-current="page"'; ?>>
+      <a href="<?php echo esc_url($url); ?>"<?php if ($active === $icon) echo ' aria-current="page"'; ?><?php if (!empty($args['dark'])) echo ' aria-label="' . esc_attr($label) . '"'; ?>>
+        <?php if (!empty($args['dark'])) : ?>
+          <span class="inspiration-nav-icon inspiration-nav-icon--<?php echo esc_attr($icon); ?>" aria-hidden="true">
+            <img src="<?php echo esc_url(get_theme_file_uri('/assets/images/inspiration/nav-' . ('know-how' === $icon ? 'know-how' : 'icons') . '.webp')); ?>" alt="">
+          </span>
+        <?php else : ?>
         <img class="know-how-nav-<?php echo esc_attr($icon); ?>"
           src="<?php echo esc_url(get_theme_file_uri('/assets/images/know-how/nav-' . $icon . '.png')); ?>"
           alt="<?php echo esc_attr($label); ?>">
+        <?php endif; ?>
       </a>
     <?php endforeach; ?>
   </nav>

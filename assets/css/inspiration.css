@@ -1,0 +1,469 @@
+.inspiration-page {
+  background-color: var(--theme-color-secondary);
+}
+
+.inspiration-page #page {
+  max-width: 1440px;
+  margin-inline: auto;
+  container-type: inline-size;
+  overflow: clip;
+}
+
+.inspiration-page #content { min-height: 0; }
+
+.inspiration-page .know-how-header,
+.inspiration-page #colophon {
+  color: var(--theme-color-secondary);
+  background: #303030;
+}
+
+.inspiration-page .know-how-header nav {
+  min-height: 14.4cqw;
+  padding-inline: 2.5%;
+}
+
+.inspiration-nav-icon {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  width: var(--icon-width);
+  aspect-ratio: var(--icon-ratio);
+}
+
+.inspiration-page .know-how-header .inspiration-nav-icon img {
+  position: absolute;
+  top: var(--icon-top, 0);
+  left: var(--icon-left, 0);
+  width: var(--sprite-width);
+  height: var(--sprite-height, 100%);
+  max-width: none;
+}
+
+.inspiration-nav-icon--home {
+  --icon-width: 12cqw;
+  --icon-ratio: 1015 / 902;
+  --icon-left: -98.82%;
+  --sprite-width: 403.55%;
+}
+
+.inspiration-nav-icon--know-how {
+  --icon-width: 11.7cqw;
+  --icon-ratio: 962 / 723;
+  --icon-left: -223.18%;
+  --icon-top: -13.97%;
+  --sprite-width: 425.78%;
+  --sprite-height: 124.76%;
+}
+
+.inspiration-nav-icon--equipment {
+  --icon-width: 9.4cqw;
+  --icon-ratio: 94 / 111;
+  --sprite-width: 533.28%;
+}
+
+.inspiration-nav-icon--inspiration {
+  --icon-width: 10.4cqw;
+  --icon-ratio: 108 / 128;
+  --icon-left: -436.83%;
+  --sprite-width: 536.83%;
+}
+
+.inspiration-page #colophon { min-height: 14.4cqw; }
+.inspiration-page #colophon .know-how-social { gap: 2cqw; }
+.inspiration-page #colophon .know-how-social img { width: 6.4cqw; }
+
+.inspiration-section {
+  display: flow-root;
+  position: relative;
+  padding: 3.5cqw 0 6cqw;
+  color: var(--theme-color-secondary);
+  font: clamp(.9375rem, 3.7cqw, 1.5rem)/1.35 Optima, Candara, serif;
+}
+
+.inspiration-paper {
+  background: var(--inspiration-paper) center / 100% 100% no-repeat;
+}
+
+.inspiration-panel {
+  width: 68%;
+  margin-left: 8.8%;
+  padding: 4cqw 6cqw 5cqw;
+}
+
+.inspiration-section h1,
+.inspiration-section h2,
+.inspiration-campaign-story h3 {
+  margin: 0 0 .32em;
+  font-weight: 400;
+  line-height: 1.05;
+  overflow-wrap: anywhere;
+}
+
+.inspiration-section h1,
+.inspiration-section h2 { font-size: clamp(1.625rem, 8.1cqw, 4rem); }
+.inspiration-section h1 { text-align: center; }
+.inspiration-copy > :last-child { margin-bottom: 0; }
+
+.inspiration-intro {
+  padding-top: 10.6cqw;
+  padding-bottom: 6cqw;
+}
+
+.inspiration-intro .inspiration-panel {
+  width: 83%;
+  min-height: 53cqw;
+  margin-inline: auto;
+  padding: 6cqw 7.6cqw;
+}
+
+.inspiration-miniatures .inspiration-panel,
+.inspiration-campaign .inspiration-panel {
+  margin: 0 8.8% 0 auto;
+}
+
+.inspiration-gallery {
+  display: flex;
+  gap: 3cqw;
+  width: 90%;
+  margin: 5cqw auto 0;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+}
+
+.inspiration-gallery-group {
+  flex: 0 0 100%;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 3cqw 2cqw;
+  scroll-snap-align: start;
+}
+
+.inspiration-card {
+  min-width: 0;
+  margin: 0;
+}
+
+.inspiration-card-visual {
+  display: grid;
+  align-items: center;
+  min-width: 0;
+}
+
+.inspiration-framed {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+.inspiration-framed::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 7%;
+  background: #303030;
+}
+
+.inspiration-framed::after {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  top: 50%;
+  left: 50%;
+  width: var(--frame-width, 129%);
+  height: var(--frame-height, 77.52%);
+  transform: translate(-50%, -50%) rotate(var(--frame-angle, 90deg));
+  background: var(--inspiration-frame) center / 100% 100% no-repeat;
+  pointer-events: none;
+}
+
+.inspiration-gallery .inspiration-card-visual {
+  aspect-ratio: 355 / 458;
+  padding: 9%;
+}
+
+.inspiration-gallery img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  object-fit: contain;
+}
+
+.inspiration-card figcaption,
+.inspiration-party figcaption {
+  width: fit-content;
+  max-width: 100%;
+  margin-top: .25em;
+  padding: .4em .6em;
+  font-size: clamp(.75rem, 3.05cqw, 1.5rem);
+  line-height: 1.17;
+  overflow-wrap: anywhere;
+}
+
+.inspiration-card figcaption strong,
+.inspiration-card figcaption span {
+  display: block;
+}
+
+.inspiration-card figcaption strong {
+  font-family: var(--theme-font-family-2);
+  font-weight: 400;
+  font-size: 1.12em;
+}
+
+.inspiration-characters .inspiration-card figcaption { margin-inline: auto; }
+
+.inspiration-projects-frame {
+  width: 93%;
+  margin: 5cqw auto 0;
+  min-height: 117cqw;
+  padding: 9cqw 9cqw 10cqw;
+}
+
+.inspiration-projects-frame::after {
+  display: none;
+}
+
+.inspiration-projects-ornament {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  container-type: size;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.inspiration-projects-ornament::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100cqh;
+  height: 100cqw;
+  transform: translate(-50%, -50%) rotate(90deg);
+  background: var(--inspiration-frame) center / 100% 100% no-repeat;
+}
+
+.inspiration-projects-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, .7fr) minmax(0, 1.55fr);
+  grid-template-areas: "poster poster video" "poster poster skull" "audio tower skull";
+  gap: .7em .45em;
+  align-items: start;
+}
+
+.inspiration-projects .inspiration-card--1 { grid-area: poster; }
+.inspiration-projects .inspiration-card--2 { grid-area: video; }
+.inspiration-projects .inspiration-card--3 { grid-area: skull; }
+.inspiration-projects .inspiration-card--4 { grid-area: audio; }
+.inspiration-projects .inspiration-card--5 { grid-area: tower; }
+
+.inspiration-projects .inspiration-card :is(img, video, audio) {
+  display: block;
+  width: 100%;
+}
+
+.inspiration-projects .inspiration-card :is(img, video) {
+  height: auto;
+}
+
+.inspiration-projects .inspiration-card--2 video { aspect-ratio: 16 / 9; }
+.inspiration-projects .inspiration-card--3 .inspiration-card-visual { aspect-ratio: 4 / 5; }
+.inspiration-projects .inspiration-card--3 img {
+  height: 100%;
+  min-height: 0;
+  object-fit: cover;
+}
+.inspiration-projects audio { min-width: 0; max-width: 100%; }
+
+.inspiration-campaign-story {
+  width: 82%;
+  margin: 5cqw auto 0;
+  padding: 6cqw 8cqw;
+}
+
+.inspiration-campaign-story h3 {
+  font-size: clamp(1.625rem, 7.8cqw, 3.5rem);
+}
+
+.inspiration-campaign-tagline {
+  margin-bottom: .6em;
+  font-size: 1.15em;
+}
+
+.inspiration-party {
+  position: relative;
+  z-index: 1;
+  width: 61%;
+  margin: 4cqw 0 0 7.5%;
+}
+
+.inspiration-party .inspiration-framed {
+  --frame-width: 100%;
+  --frame-height: 100%;
+  --frame-angle: 0deg;
+  padding: 8%;
+}
+
+.inspiration-party img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.inspiration-figure {
+  position: absolute;
+  display: block;
+  width: 44%;
+  height: auto;
+  pointer-events: none;
+}
+
+.inspiration-campaign .inspiration-figure {
+  right: -7%;
+  bottom: 9.6cqw;
+}
+
+.inspiration-recap {
+  padding-bottom: 27cqw;
+}
+
+.inspiration-recap .inspiration-panel {
+  width: 75%;
+  margin: 0 7.8% 0 auto;
+  padding: 6cqw 7cqw 16cqw;
+  font-size: clamp(.875rem, 3.65cqw, 1.125rem);
+}
+
+.inspiration-recap .inspiration-figure {
+  bottom: -1cqw;
+  left: -6%;
+  width: 39%;
+}
+
+.inspiration-page :is(a, audio, video, .inspiration-gallery):focus-visible {
+  outline: 3px solid #aa4a89;
+  outline-offset: 3px;
+}
+
+@media (min-width: 768px) {
+  .inspiration-page .know-how-header nav {
+    min-height: 10.97cqw;
+    padding-inline: 3.2%;
+  }
+
+  .inspiration-nav-icon--home { --icon-width: 9.23cqw; }
+  .inspiration-nav-icon--know-how { --icon-width: 9.93cqw; }
+  .inspiration-nav-icon--equipment { --icon-width: 6.53cqw; }
+  .inspiration-nav-icon--inspiration { --icon-width: 7.5cqw; }
+  .inspiration-page #colophon { min-height: 6.875cqw; }
+  .inspiration-page #colophon .know-how-social { gap: min(1cqw, 12px); }
+  .inspiration-page #colophon .know-how-social img { width: 5cqw; }
+
+  .inspiration-section {
+    padding: 3.6cqw 0 5cqw;
+    font-size: clamp(1.125rem, 2.22cqw, 2rem);
+  }
+
+  .inspiration-section h1,
+  .inspiration-section h2 { font-size: 6.67cqw; }
+
+  .inspiration-panel {
+    width: 40.31%;
+    min-height: 20cqw;
+    margin-left: 12.57%;
+    padding: 2.1cqw 3.2cqw;
+  }
+
+  .inspiration-intro {
+    min-height: 46cqw;
+    padding-top: 5.35cqw;
+  }
+
+  .inspiration-intro .inspiration-panel {
+    width: 73.33%;
+    min-height: 36.35cqw;
+    padding: 5.5cqw 5.2cqw;
+    margin-left: 11.67%;
+  }
+
+  .inspiration-intro h1 { margin-bottom: 4.3cqw; }
+  .inspiration-characters { min-height: 113.9cqw; }
+  .inspiration-miniatures { min-height: 94.45cqw; }
+
+  .inspiration-miniatures .inspiration-panel,
+  .inspiration-campaign .inspiration-panel {
+    margin-right: 9.9%;
+  }
+
+  .inspiration-gallery {
+    width: 76.3%;
+    margin-top: 2.05cqw;
+  }
+
+  .inspiration-gallery-group { gap: 4.2cqw 1.2cqw; }
+  .inspiration-miniatures .inspiration-gallery-group { row-gap: 1.3cqw; }
+  .inspiration-card figcaption,
+  .inspiration-party figcaption { font-size: clamp(.875rem, 1.67cqw, 1.5rem); }
+
+  .inspiration-projects {
+    padding-top: 3.4cqw;
+    padding-bottom: 11cqw;
+  }
+
+  .inspiration-projects-frame {
+    width: 86.3%;
+    min-height: 111cqw;
+    margin-top: 2.55cqw;
+    padding: 8cqw 8.4cqw 10cqw;
+  }
+
+  .inspiration-projects-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr) minmax(0, 2.25fr);
+    grid-template-areas: "poster poster video" "poster poster skull" "audio tower skull";
+    gap: .8cqw 1.25cqw;
+  }
+
+  .inspiration-projects .inspiration-card--3 { grid-area: skull; width: 76%; justify-self: end; }
+  .inspiration-projects .inspiration-card--3 .inspiration-card-visual { aspect-ratio: 2268 / 4032; }
+
+  .inspiration-projects .inspiration-card figcaption { font-size: clamp(.8rem, 1.42cqw, 1.25rem); }
+
+  .inspiration-campaign {
+    min-height: 121.52cqw;
+    padding-bottom: 6cqw;
+  }
+
+  .inspiration-campaign-story {
+    width: 74.76%;
+    min-height: 37.1cqw;
+    margin: 3.5cqw 0 0 8.47%;
+    padding: 4.1cqw 5cqw;
+    font-size: clamp(1rem, 1.67cqw, 1.5rem);
+  }
+
+  .inspiration-campaign-story h3 { font-size: 6.67cqw; }
+  .inspiration-campaign-tagline { font-size: 1.8em; }
+  .inspiration-party { width: 56.2%; margin: 2.65cqw 0 0 7.58%; }
+  .inspiration-campaign .inspiration-figure { width: 58%; right: -8.2%; bottom: -4cqw; }
+
+  .inspiration-recap {
+    min-height: 113.75cqw;
+    padding-top: 0;
+    padding-bottom: 9cqw;
+  }
+
+  .inspiration-recap .inspiration-panel {
+    width: 57%;
+    min-height: 89.4cqw;
+    margin: 0 6.8% 0 auto;
+    padding: 4.5cqw 5.3cqw 7cqw;
+    font-size: clamp(1rem, 1.12cqw, 1.25rem);
+  }
+
+  .inspiration-recap .inspiration-figure {
+    left: -2.85%;
+    bottom: -.1cqw;
+    width: 39%;
+  }
+}

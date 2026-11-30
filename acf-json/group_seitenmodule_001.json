@@ -1729,6 +1729,287 @@
                     "acfe_flexible_settings_size": false,
                     "acfe_flexible_modal_edit_size": false
                 },
+                "layout_inspiration_section": {
+                    "key": "layout_inspiration_section",
+                    "name": "inspiration_section",
+                    "label": "Inspiration – Abschnitt",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_ins_variant",
+                            "name": "variant",
+                            "label": "Darstellung",
+                            "type": "select",
+                            "choices": {
+                                "intro": "Einstieg",
+                                "characters": "Characters",
+                                "miniatures": "Miniatures",
+                                "projects": "DnD Stuff",
+                                "campaign": "Campaign",
+                                "recap": "Session recap"
+                            },
+                            "default_value": "intro",
+                            "required": 1
+                        },
+                        {
+                            "key": "field_ins_title",
+                            "name": "title",
+                            "label": "Überschrift",
+                            "type": "text",
+                            "required": 1
+                        },
+                        {
+                            "key": "field_ins_text",
+                            "name": "text",
+                            "label": "Text",
+                            "type": "wysiwyg",
+                            "tabs": "all",
+                            "media_upload": 0,
+                            "delay": 1
+                        },
+                        {
+                            "key": "field_ins_parchment",
+                            "name": "parchment",
+                            "label": "Dunkles Pergament",
+                            "type": "image",
+                            "return_format": "id",
+                            "preview_size": "medium",
+                            "library": "all"
+                        },
+                        {
+                            "key": "field_ins_frame",
+                            "name": "frame",
+                            "label": "Ornamentrahmen",
+                            "type": "image",
+                            "return_format": "id",
+                            "preview_size": "medium",
+                            "library": "all",
+                            "conditional_logic": [
+                                [
+                                    {
+                                        "field": "field_ins_variant",
+                                        "operator": "==",
+                                        "value": "characters"
+                                    }
+                                ],
+                                [
+                                    {
+                                        "field": "field_ins_variant",
+                                        "operator": "==",
+                                        "value": "miniatures"
+                                    }
+                                ],
+                                [
+                                    {
+                                        "field": "field_ins_variant",
+                                        "operator": "==",
+                                        "value": "projects"
+                                    }
+                                ],
+                                [
+                                    {
+                                        "field": "field_ins_variant",
+                                        "operator": "==",
+                                        "value": "campaign"
+                                    }
+                                ]
+                            ]
+                        },
+                        {
+                            "key": "field_ins_cards",
+                            "name": "cards",
+                            "label": "Galerie / Projekte",
+                            "type": "repeater",
+                            "layout": "block",
+                            "button_label": "Eintrag hinzufügen",
+                            "conditional_logic": [
+                                [
+                                    {
+                                        "field": "field_ins_variant",
+                                        "operator": "==",
+                                        "value": "characters"
+                                    }
+                                ],
+                                [
+                                    {
+                                        "field": "field_ins_variant",
+                                        "operator": "==",
+                                        "value": "miniatures"
+                                    }
+                                ],
+                                [
+                                    {
+                                        "field": "field_ins_variant",
+                                        "operator": "==",
+                                        "value": "projects"
+                                    }
+                                ]
+                            ],
+                            "sub_fields": [
+                                {
+                                    "key": "field_ins_card_title",
+                                    "name": "card_title",
+                                    "label": "Titel",
+                                    "type": "text"
+                                },
+                                {
+                                    "key": "field_ins_card_caption",
+                                    "name": "card_caption",
+                                    "label": "Untertitel",
+                                    "type": "text"
+                                },
+                                {
+                                    "key": "field_ins_card_image",
+                                    "name": "card_image",
+                                    "label": "Bild / Vorschaubild",
+                                    "type": "image",
+                                    "return_format": "id",
+                                    "preview_size": "medium",
+                                    "library": "all"
+                                },
+                                {
+                                    "key": "field_ins_card_media",
+                                    "name": "card_media",
+                                    "label": "Video oder Audio",
+                                    "type": "file",
+                                    "return_format": "id",
+                                    "library": "all",
+                                    "mime_types": "mp4,webm,mp3,m4a,ogg"
+                                },
+                                {
+                                    "key": "field_ins_card_captions",
+                                    "name": "card_captions",
+                                    "label": "Video-Untertitel (WebVTT)",
+                                    "type": "file",
+                                    "return_format": "id",
+                                    "library": "all",
+                                    "mime_types": "vtt"
+                                }
+                            ]
+                        },
+                        {
+                            "key": "field_ins_subtitle",
+                            "name": "subtitle",
+                            "label": "Kampagnentitel",
+                            "type": "text",
+                            "conditional_logic": [
+                                [
+                                    {
+                                        "field": "field_ins_variant",
+                                        "operator": "==",
+                                        "value": "campaign"
+                                    }
+                                ]
+                            ]
+                        },
+                        {
+                            "key": "field_ins_tagline",
+                            "name": "tagline",
+                            "label": "Kampagnenuntertitel",
+                            "type": "text",
+                            "conditional_logic": [
+                                [
+                                    {
+                                        "field": "field_ins_variant",
+                                        "operator": "==",
+                                        "value": "campaign"
+                                    }
+                                ]
+                            ]
+                        },
+                        {
+                            "key": "field_ins_body",
+                            "name": "body",
+                            "label": "Kampagnentext",
+                            "type": "wysiwyg",
+                            "tabs": "all",
+                            "media_upload": 0,
+                            "delay": 1,
+                            "conditional_logic": [
+                                [
+                                    {
+                                        "field": "field_ins_variant",
+                                        "operator": "==",
+                                        "value": "campaign"
+                                    }
+                                ]
+                            ]
+                        },
+                        {
+                            "key": "field_ins_picture",
+                            "name": "picture",
+                            "label": "Gruppenfoto",
+                            "type": "image",
+                            "return_format": "id",
+                            "preview_size": "medium",
+                            "library": "all",
+                            "conditional_logic": [
+                                [
+                                    {
+                                        "field": "field_ins_variant",
+                                        "operator": "==",
+                                        "value": "campaign"
+                                    }
+                                ]
+                            ]
+                        },
+                        {
+                            "key": "field_ins_picture_label",
+                            "name": "picture_label",
+                            "label": "Bildunterschrift",
+                            "type": "text",
+                            "conditional_logic": [
+                                [
+                                    {
+                                        "field": "field_ins_variant",
+                                        "operator": "==",
+                                        "value": "campaign"
+                                    }
+                                ]
+                            ]
+                        },
+                        {
+                            "key": "field_ins_figure",
+                            "name": "figure",
+                            "label": "Figur am Rand",
+                            "type": "image",
+                            "return_format": "id",
+                            "preview_size": "medium",
+                            "library": "all",
+                            "conditional_logic": [
+                                [
+                                    {
+                                        "field": "field_ins_variant",
+                                        "operator": "==",
+                                        "value": "campaign"
+                                    }
+                                ],
+                                [
+                                    {
+                                        "field": "field_ins_variant",
+                                        "operator": "==",
+                                        "value": "recap"
+                                    }
+                                ]
+                            ]
+                        },
+                        {
+                            "key": "field_ins_contact_email",
+                            "name": "contact_email",
+                            "label": "Kontakt-E-Mail im Footer",
+                            "type": "email",
+                            "conditional_logic": [
+                                [
+                                    {
+                                        "field": "field_ins_variant",
+                                        "operator": "==",
+                                        "value": "intro"
+                                    }
+                                ]
+                            ]
+                        }
+                    ]
+                },
                 "layout_equipment_section": {
                     "key": "layout_equipment_section",
                     "name": "equipment_section",
@@ -2426,5 +2707,5 @@
             "json"
         ]
     },
-    "modified": 1796057199
+    "modified": 1796058055
 }

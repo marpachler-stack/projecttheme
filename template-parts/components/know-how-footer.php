@@ -1,5 +1,6 @@
 <?php
 $contact_email = sanitize_email($args['contact_email'] ?? 'marie.pachler@gmail.com');
+$dark = !empty($args['inspiration_design']);
 $social_icons = [
   'instagram' => 'Instagram',
   'twitch' => 'Twitch',
@@ -27,7 +28,7 @@ if (! empty($footer_menus['menu-footer'])) {
     <a class="know-how-email" href="<?php echo esc_url('mailto:' . $contact_email); ?>"><?php echo esc_html($contact_email); ?></a>
   <?php endif; ?>
   <a class="know-how-footer-home" href="<?php echo esc_url(home_url('/')); ?>">
-    <img src="<?php echo esc_url(get_theme_file_uri('/assets/images/know-how/footer-mark.png')); ?>" alt="Home">
+    <img src="<?php echo esc_url(get_theme_file_uri($dark ? '/assets/images/inspiration/footer-dragon.webp' : '/assets/images/know-how/footer-mark.png')); ?>" alt="Home">
   </a>
   <div class="know-how-social">
     <?php foreach ($social_icons as $network => $label) : ?>
@@ -35,10 +36,10 @@ if (! empty($footer_menus['menu-footer'])) {
         <a href="<?php echo esc_url($social_urls[$network]); ?>">
       <?php endif; ?>
       <picture>
-        <?php if (!empty($args['equipment_design'])) : ?>
-          <source media="(max-width: 767px)" srcset="<?php echo esc_url(get_theme_file_uri('/assets/images/equipment/' . $network . '-mobile.svg')); ?>">
+        <?php if ($dark || !empty($args['equipment_design'])) : ?>
+          <source media="(max-width: 767px)" srcset="<?php echo esc_url(get_theme_file_uri('/assets/images/' . ($dark ? 'inspiration' : 'equipment') . '/' . $network . '-mobile.svg')); ?>">
         <?php endif; ?>
-        <img src="<?php echo esc_url(get_theme_file_uri('/assets/images/know-how/' . $network . '.svg')); ?>"
+        <img src="<?php echo esc_url(get_theme_file_uri('/assets/images/' . ($dark ? 'inspiration' : 'know-how') . '/' . $network . '.svg')); ?>"
           alt="<?php echo esc_attr($label); ?>" width="48" height="48">
       </picture>
       <?php if (isset($social_urls[$network])) : ?>
