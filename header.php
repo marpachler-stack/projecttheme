@@ -10,7 +10,7 @@
 
 <?php
 $design_classes = [];
-foreach (['welcome_design' => 'welcome-page', 'know_how' => 'know-how-page', 'starting_design' => 'starting-page'] as $argument => $class) {
+foreach (['welcome_design' => 'welcome-page', 'know_how' => 'know-how-page', 'starting_design' => 'starting-page', 'equipment_design' => 'equipment-page'] as $argument => $class) {
   if (!empty($args[$argument])) {
     $design_classes[] = $class;
   }
@@ -23,8 +23,11 @@ foreach (['welcome_design' => 'welcome-page', 'know_how' => 'know-how-page', 'st
 <?php endif; ?>
 <div id="page" class="site">
 
-  <?php if ( ! empty( $args['know_how'] ) || ! empty( $args['welcome_design'] ) ) : ?>
-    <?php get_template_part( 'template-parts/components/know-how-nav', null, ['active' => ! empty( $args['welcome_design'] ) ? 'home' : 'know-how'] ); ?>
+  <?php if ( ! empty( $args['know_how'] ) || ! empty( $args['welcome_design'] ) || ! empty($args['equipment_design']) ) : ?>
+    <?php
+    $active = !empty($args['equipment_design']) ? 'equipment' : (!empty($args['welcome_design']) ? 'home' : 'know-how');
+    get_template_part('template-parts/components/know-how-nav', null, ['active' => $active]);
+    ?>
   <?php elseif (empty($args['starting_design'])) : ?>
   <header id="masthead" class="site-header">
     <div class="site-branding">

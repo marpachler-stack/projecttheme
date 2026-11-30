@@ -1729,6 +1729,218 @@
                     "acfe_flexible_settings_size": false,
                     "acfe_flexible_modal_edit_size": false
                 },
+                "layout_equipment_section": {
+                    "key": "layout_equipment_section",
+                    "name": "equipment_section",
+                    "label": "Equipment – Abschnitt",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_eq_variant",
+                            "name": "variant",
+                            "label": "Darstellung",
+                            "type": "select",
+                            "choices": {
+                                "intro": "Einstieg",
+                                "starter": "Starter Equipment",
+                                "optional": "Nice to haves",
+                                "glossary": "Glossar",
+                                "downloads": "Ressourcenlinks"
+                            },
+                            "default_value": "intro",
+                            "required": 1
+                        },
+                        {
+                            "key": "field_eq_title",
+                            "name": "title",
+                            "label": "Überschrift",
+                            "type": "text",
+                            "required": 1,
+                            "conditional_logic": [
+                                [
+                                    {
+                                        "field": "field_eq_variant",
+                                        "operator": "==",
+                                        "value": "intro"
+                                    }
+                                ],
+                                [
+                                    {
+                                        "field": "field_eq_variant",
+                                        "operator": "==",
+                                        "value": "starter"
+                                    }
+                                ],
+                                [
+                                    {
+                                        "field": "field_eq_variant",
+                                        "operator": "==",
+                                        "value": "optional"
+                                    }
+                                ],
+                                [
+                                    {
+                                        "field": "field_eq_variant",
+                                        "operator": "==",
+                                        "value": "glossary"
+                                    }
+                                ]
+                            ]
+                        },
+                        {
+                            "key": "field_eq_text",
+                            "name": "text",
+                            "label": "Text",
+                            "type": "wysiwyg",
+                            "tabs": "all",
+                            "media_upload": 0,
+                            "delay": 1,
+                            "conditional_logic": [
+                                [
+                                    {
+                                        "field": "field_eq_variant",
+                                        "operator": "==",
+                                        "value": "intro"
+                                    }
+                                ],
+                                [
+                                    {
+                                        "field": "field_eq_variant",
+                                        "operator": "==",
+                                        "value": "starter"
+                                    }
+                                ],
+                                [
+                                    {
+                                        "field": "field_eq_variant",
+                                        "operator": "==",
+                                        "value": "optional"
+                                    }
+                                ],
+                                [
+                                    {
+                                        "field": "field_eq_variant",
+                                        "operator": "==",
+                                        "value": "glossary"
+                                    }
+                                ]
+                            ]
+                        },
+                        {
+                            "key": "field_eq_parchment",
+                            "name": "parchment",
+                            "label": "Pergament",
+                            "type": "image",
+                            "return_format": "id",
+                            "preview_size": "medium",
+                            "library": "all"
+                        },
+                        {
+                            "key": "field_eq_artwork",
+                            "name": "artwork",
+                            "label": "Illustrationen",
+                            "type": "repeater",
+                            "layout": "table",
+                            "button_label": "Illustration hinzufügen",
+                            "conditional_logic": [
+                                [
+                                    {
+                                        "field": "field_eq_variant",
+                                        "operator": "==",
+                                        "value": "starter"
+                                    }
+                                ],
+                                [
+                                    {
+                                        "field": "field_eq_variant",
+                                        "operator": "==",
+                                        "value": "optional"
+                                    }
+                                ],
+                                [
+                                    {
+                                        "field": "field_eq_variant",
+                                        "operator": "==",
+                                        "value": "glossary"
+                                    }
+                                ]
+                            ],
+                            "sub_fields": [
+                                {
+                                    "key": "field_eq_slot",
+                                    "name": "slot",
+                                    "label": "Bildposition",
+                                    "type": "select",
+                                    "choices": {
+                                        "starter-kit": "Starter-Set",
+                                        "dice-bowl": "Würfelschale",
+                                        "dice-spread": "Würfelgruppe",
+                                        "horned-portrait": "Porträt",
+                                        "tiefling": "Tiefling",
+                                        "die-round": "Einzelwürfel rund",
+                                        "die-poly": "Einzelwürfel polyedrisch",
+                                        "die-square": "Einzelwürfel eckig",
+                                        "die-crop": "Einzelwürfel Ausschnitt",
+                                        "tavern": "Taverne"
+                                    },
+                                    "required": 1
+                                },
+                                {
+                                    "key": "field_eq_image",
+                                    "name": "image",
+                                    "label": "Bild",
+                                    "type": "image",
+                                    "return_format": "id",
+                                    "preview_size": "thumbnail",
+                                    "library": "all",
+                                    "required": 1
+                                }
+                            ]
+                        },
+                        {
+                            "key": "field_eq_links",
+                            "name": "links",
+                            "label": "Ressourcenlinks",
+                            "type": "repeater",
+                            "layout": "table",
+                            "button_label": "Link hinzufügen",
+                            "conditional_logic": [
+                                [
+                                    {
+                                        "field": "field_eq_variant",
+                                        "operator": "==",
+                                        "value": "downloads"
+                                    }
+                                ]
+                            ],
+                            "sub_fields": [
+                                {
+                                    "key": "field_eq_link",
+                                    "name": "link",
+                                    "label": "Link",
+                                    "type": "link",
+                                    "return_format": "array",
+                                    "required": 1
+                                }
+                            ]
+                        },
+                        {
+                            "key": "field_eq_contact_email",
+                            "name": "contact_email",
+                            "label": "Kontakt-E-Mail im Footer",
+                            "type": "email",
+                            "conditional_logic": [
+                                [
+                                    {
+                                        "field": "field_eq_variant",
+                                        "operator": "==",
+                                        "value": "intro"
+                                    }
+                                ]
+                            ]
+                        }
+                    ]
+                },
                 "layout_know_how_section": {
                     "key": "layout_know_how_section",
                     "name": "know_how_section",
@@ -2214,5 +2426,5 @@
             "json"
         ]
     },
-    "modified": 1796056786
+    "modified": 1796057199
 }

@@ -1,0 +1,414 @@
+.equipment-page #page {
+  max-width: 1440px;
+  margin-inline: auto;
+  container-type: inline-size;
+  overflow: clip;
+}
+
+.equipment-page #content {
+  min-height: 0;
+}
+
+.equipment-section {
+  position: relative;
+  isolation: isolate;
+  display: flow-root;
+  color: #171717;
+  font: clamp(.875rem, 3.75cqw, 1.5rem)/1.3 Optima, Candara, serif;
+}
+
+.equipment-page .know-how-header nav {
+  min-height: 17.6cqw;
+  padding-inline: 2.13%;
+}
+
+.equipment-page .know-how-header .know-how-nav-home { width: 12cqw; }
+.equipment-page .know-how-header .know-how-nav-know-how { width: 10.67cqw; }
+.equipment-page .know-how-header .know-how-nav-equipment { width: 9.87cqw; }
+.equipment-page .know-how-header .know-how-nav-inspiration { width: 10.13cqw; }
+
+.equipment-page #colophon {
+  min-height: 16.53cqw;
+}
+
+.equipment-page #colophon .know-how-social {
+  gap: 3.2cqw;
+}
+
+.equipment-page #colophon .know-how-social img {
+  width: 6.4cqw;
+}
+
+.equipment-paper {
+  background: var(--equipment-paper) center / 100% 100% no-repeat;
+}
+
+.equipment-panel {
+  position: relative;
+  z-index: 1;
+  width: 81.33%;
+  margin-inline: auto;
+  padding: 4cqw 8cqw;
+}
+
+.equipment-panel h1,
+.equipment-panel h2 {
+  margin: 0 0 .36em;
+  color: #7d3b67;
+  font-size: clamp(1.65rem, 8.5cqw, 3.5rem);
+  font-weight: 400;
+  line-height: 1;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.equipment-intro {
+  min-height: 87.73cqw;
+  padding: 14.13cqw 0 3cqw;
+}
+
+.equipment-intro .equipment-panel {
+  min-height: 70.4cqw;
+  padding-inline: 10.4cqw;
+  background-size: cover;
+  font-size: clamp(1rem, 4.27cqw, 1.6rem);
+}
+
+.equipment-copy :last-child {
+  margin-bottom: 0;
+}
+
+.equipment-copy ul {
+  display: grid;
+  gap: .4em;
+  margin: .6em 0 0;
+  padding-left: 1em;
+  list-style: none;
+}
+
+.equipment-copy li {
+  position: relative;
+}
+
+.equipment-copy li::before {
+  content: "";
+  position: absolute;
+  left: -1.15em;
+  top: .13em;
+  width: .95em;
+  height: .95em;
+  background: url("../images/know-how/quill.webp") center / contain no-repeat;
+}
+
+.equipment-copy li::first-letter,
+.equipment-copy dt {
+  font-family: var(--theme-font-family-2);
+}
+
+.equipment-starter {
+  z-index: 2;
+  min-height: 97.33cqw;
+  padding: 1.6cqw 0 12cqw;
+}
+
+.equipment-starter .equipment-panel,
+.equipment-optional .equipment-panel {
+  width: 59.73%;
+  padding-inline: 7.5cqw;
+}
+
+.equipment-starter .equipment-panel {
+  min-height: 76.27cqw;
+  margin-left: 9.33%;
+}
+
+.equipment-optional {
+  z-index: 1;
+  min-height: 120cqw;
+  padding: 16.27cqw 0 19cqw;
+}
+
+.equipment-optional .equipment-panel {
+  min-height: 82.93cqw;
+  margin-right: 7.73%;
+}
+
+.equipment-art {
+  position: absolute;
+  pointer-events: none;
+}
+
+.equipment-art img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.equipment-art--starter-kit {
+  display: none;
+}
+
+.equipment-art--dice-bowl {
+  z-index: 2;
+  top: 6.4cqw;
+  left: 62.67%;
+  width: 34.4%;
+}
+
+.equipment-art--dice-spread {
+  z-index: 2;
+  top: 61.8cqw;
+  left: 47.96%;
+  width: 46.16%;
+  aspect-ratio: 173 / 140;
+  overflow: hidden;
+}
+
+.equipment-art--dice-spread img {
+  position: absolute;
+  top: -59.6%;
+  left: -63.24%;
+  width: 243.05%;
+  height: 200.66%;
+  max-width: none;
+}
+
+.equipment-art--die-round { top: 13.87cqw; left: 15.2%; width: 13.6%; }
+.equipment-art--die-poly { top: 1.87cqw; left: 34.93%; width: 15.2%; }
+.equipment-art--die-square { z-index: 2; top: 32.27cqw; left: 23.47%; width: 19.47%; }
+
+.equipment-art--die-crop {
+  top: 45cqw;
+  left: 9.39%;
+  width: 18.75%;
+  aspect-ratio: 70 / 61;
+  overflow: hidden;
+  transform: rotate(-20deg);
+}
+
+.equipment-art--die-crop img {
+  width: 155.33%;
+  height: 228.28%;
+  max-width: none;
+}
+
+.equipment-art--horned-portrait {
+  z-index: 2;
+  bottom: -6cqw;
+  left: 3.73%;
+  width: 38.93%;
+}
+
+.equipment-art--tiefling {
+  z-index: 2;
+  right: -9%;
+  bottom: -22cqw;
+  width: 44.53%;
+}
+
+.equipment-glossary {
+  padding-top: 4.27cqw;
+}
+
+.equipment-glossary .equipment-panel {
+  width: 81.87%;
+  min-height: 165.87cqw;
+  padding: 8cqw 9cqw 14cqw;
+}
+
+.equipment-glossary dd {
+  margin: 0;
+}
+
+.equipment-glossary dt {
+  font-weight: 400;
+  font-size: 1.12em;
+}
+
+.equipment-glossary dl {
+  display: grid;
+  gap: .5em;
+  margin: 0;
+}
+
+.equipment-art--tavern {
+  position: relative;
+  z-index: 2;
+  width: 84.27%;
+  aspect-ratio: 951 / 1200;
+  margin: -13cqw auto 0;
+  overflow: hidden;
+}
+
+.equipment-art--tavern img {
+  width: 100%;
+  height: 120.83%;
+}
+
+.equipment-downloads {
+  padding: 4cqw 8cqw 8cqw;
+}
+
+.equipment-downloads ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .8rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.equipment-downloads li:first-child {
+  grid-column: 1 / -1;
+  width: calc((100% - .8rem) / 2);
+}
+
+.equipment-downloads a {
+  display: grid;
+  place-items: center;
+  height: 100%;
+  min-height: 3.25rem;
+  padding: .65em;
+  color: #171717;
+  text-align: center;
+  text-decoration: underline;
+}
+
+.equipment-page a:focus-visible,
+.equipment-downloads a:focus-visible {
+  outline: 3px solid #a9448b;
+  outline-offset: 3px;
+}
+
+@media (min-width: 768px) {
+  .equipment-page .know-how-header nav {
+    min-height: 9.86cqw;
+    padding-inline: 3%;
+  }
+
+  .equipment-page .know-how-header .know-how-nav-home { width: 7.7cqw; }
+  .equipment-page .know-how-header .know-how-nav-know-how { width: 8.2cqw; }
+  .equipment-page .know-how-header .know-how-nav-equipment { width: 6.2cqw; }
+  .equipment-page .know-how-header .know-how-nav-inspiration { width: 7.2cqw; }
+  .equipment-page #colophon { min-height: 6.875cqw; }
+  .equipment-page #colophon .know-how-social { gap: min(1cqw, 12px); }
+  .equipment-page #colophon .know-how-social img { width: min(5cqw, 72px); }
+
+  .equipment-section {
+    font-size: clamp(1.1rem, 2.22cqw, 2rem);
+  }
+
+  .equipment-panel h1,
+  .equipment-panel h2 {
+    font-size: 6.67cqw;
+    margin-bottom: 4.2cqw;
+  }
+
+  .equipment-intro {
+    min-height: 52.64cqw;
+    padding: 11.67cqw 0 2.64cqw;
+  }
+
+  .equipment-intro .equipment-panel {
+    width: 85.35%;
+    min-height: 38.33cqw;
+    padding: 5.9cqw 7.5cqw 5cqw;
+    font-size: inherit;
+  }
+
+  .equipment-starter {
+    min-height: 83.33cqw;
+    padding: 5.35cqw 0 8cqw;
+  }
+
+  .equipment-starter .equipment-panel,
+  .equipment-optional .equipment-panel {
+    width: 50.63%;
+    min-height: 68.26cqw;
+    padding: 4.2cqw 3.4cqw 5cqw;
+  }
+
+  .equipment-starter .equipment-panel { margin-left: 6.8%; }
+  .equipment-optional .equipment-panel { margin-right: 5.83%; }
+  .equipment-starter .equipment-panel h2 {
+    margin: 0 -3cqw 2.3cqw;
+    font-size: 6.3cqw;
+    text-wrap: wrap;
+  }
+
+  .equipment-starter .equipment-copy,
+  .equipment-optional .equipment-copy {
+    padding-inline: 1.5cqw;
+  }
+
+  .equipment-starter .equipment-copy ul {
+    font-size: clamp(1rem, 1.81cqw, 1.625rem);
+  }
+
+  .equipment-copy ul {
+    gap: .66em;
+  }
+
+  .equipment-art--starter-kit {
+    display: block;
+    position: relative;
+    aspect-ratio: 608 / 272;
+    margin: 4.2cqw -.4cqw 0;
+    overflow: hidden;
+  }
+
+  .equipment-art--starter-kit img { height: 149.26%; }
+  .equipment-art--dice-bowl { top: 3.68cqw; left: 61.88%; width: 34.58%; }
+
+  .equipment-art--dice-spread {
+    top: 30.76cqw;
+    left: 27.64%;
+    width: 103.06%;
+    aspect-ratio: 3 / 2;
+    overflow: visible;
+  }
+
+  .equipment-art--dice-spread img {
+    position: static;
+    width: 100%;
+    height: auto;
+  }
+
+  .equipment-optional {
+    min-height: 93.75cqw;
+    padding: 9.79cqw 0 12cqw;
+  }
+
+  .equipment-art--die-round { top: 6.32cqw; left: 14.65%; width: 12.85%; }
+  .equipment-art--die-poly { top: -5.14cqw; left: 33.19%; width: 14.38%; }
+  .equipment-art--die-square { top: 28.61cqw; left: 22.57%; width: 18.26%; }
+  .equipment-art--die-crop { top: 35.99cqw; left: 8.17%; width: 20.91%; }
+
+  .equipment-art--horned-portrait { bottom: -.55cqw; left: 5.42%; width: 46.6%; }
+  .equipment-art--tiefling { bottom: -21cqw; right: -9%; width: 49.24%; }
+  .equipment-glossary { padding-top: 0; }
+
+  .equipment-glossary .equipment-panel {
+    width: 73.68%;
+    min-height: 118.61cqw;
+    padding: 5.35cqw 7.1cqw 13cqw;
+  }
+
+  .equipment-glossary .equipment-copy {
+    font-size: clamp(1.02rem, 1.67cqw, 1.5rem);
+  }
+
+  .equipment-glossary dl { gap: 1.05cqw; }
+  .equipment-glossary dt { font-size: clamp(1.2rem, 2.22cqw, 2rem); }
+  .equipment-art--tavern { width: 73.06%; margin-top: -27.5cqw; }
+  .equipment-downloads { padding: 2.78cqw 5.56cqw 9.58cqw; }
+  .equipment-downloads ul { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.22cqw; }
+  .equipment-downloads li:first-child { grid-column: auto; width: auto; }
+  .equipment-downloads a { min-height: 11.94cqw; }
+}
+
+@media (min-width: 768px) and (max-width: 1100px) {
+  .equipment-glossary .equipment-panel {
+    padding-bottom: 29cqw;
+  }
+}

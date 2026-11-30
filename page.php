@@ -6,6 +6,17 @@ $modules = (array) get_post_meta($page_id, 'page_modules', true);
 if (is_page('startseite') && in_array('starting_page_desktop', $modules, true)) {
   $page_args['starting_design'] = true;
 }
+if (is_page('equipment')) {
+  foreach ($modules as $index => $layout) {
+    if ('equipment_section' === $layout) {
+      $page_args['equipment_design'] = true;
+      if ('intro' === get_post_meta($page_id, 'page_modules_' . $index . '_variant', true)) {
+        $page_args['contact_email'] = get_post_meta($page_id, 'page_modules_' . $index . '_contact_email', true);
+        break;
+      }
+    }
+  }
+}
 if (is_page('about-us')) {
   $welcome_index = array_search('homepage_desktop', $modules, true);
   if (false !== $welcome_index) {

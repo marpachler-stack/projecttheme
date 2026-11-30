@@ -118,21 +118,34 @@ add_filter('document_title_parts', static function ($parts) {
         unset($parts['tagline']);
         return $parts;
     }
-    if (is_page(['about-us', 'know-how'])) {
+    if (is_page(['about-us', 'know-how', 'equipment'])) {
         $parts['site'] = 'DnD';
     }
     return $parts;
 });
 
 add_action('wp_head', static function () {
-    if (!is_page(['about-us', 'know-how', 'startseite']) || defined('WPSEO_VERSION') || defined('RANK_MATH_VERSION')) {
+    if (!is_page(['about-us', 'know-how', 'startseite', 'equipment']) || defined('WPSEO_VERSION') || defined('RANK_MATH_VERSION')) {
         return;
     }
 
     $page_id = get_queried_object_id();
-    $layout = is_page('know-how') ? 'know_how_section' : (is_page('startseite') ? 'starting_page_desktop' : 'homepage_desktop');
+    $layout = [
+        'know-how' => 'know_how_section',
+        'startseite' => 'starting_page_desktop',
+        'about-us' => 'homepage_desktop',
+        'equipment' => 'equipment_section',
+    ][get_post_field('post_name', $page_id)];
     $modules = (array) get_post_meta($page_id, 'page_modules', true);
     $index = array_search($layout, $modules, true);
+    if ('equipment_section' === $layout) {
+        foreach ($modules as $row => $module) {
+            if ($layout === $module && 'intro' === get_post_meta($page_id, 'page_modules_' . $row . '_variant', true)) {
+                $index = $row;
+                break;
+            }
+        }
+    }
     $text = false !== $index ? get_post_meta($page_id, 'page_modules_' . $index . '_text', true) : '';
     if (false !== $index && 'starting_page_desktop' === $layout) {
         $text = get_post_meta($page_id, 'page_modules_' . $index . '_title', true) . ' ' . $text;

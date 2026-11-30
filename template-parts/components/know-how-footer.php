@@ -34,8 +34,13 @@ if (! empty($footer_menus['menu-footer'])) {
       <?php if (isset($social_urls[$network])) : ?>
         <a href="<?php echo esc_url($social_urls[$network]); ?>">
       <?php endif; ?>
-      <img src="<?php echo esc_url(get_theme_file_uri('/assets/images/know-how/' . $network . '.svg')); ?>"
-        alt="<?php echo esc_attr($label); ?>" width="48" height="48">
+      <picture>
+        <?php if (!empty($args['equipment_design'])) : ?>
+          <source media="(max-width: 767px)" srcset="<?php echo esc_url(get_theme_file_uri('/assets/images/equipment/' . $network . '-mobile.svg')); ?>">
+        <?php endif; ?>
+        <img src="<?php echo esc_url(get_theme_file_uri('/assets/images/know-how/' . $network . '.svg')); ?>"
+          alt="<?php echo esc_attr($label); ?>" width="48" height="48">
+      </picture>
       <?php if (isset($social_urls[$network])) : ?>
         </a>
       <?php endif; ?>
