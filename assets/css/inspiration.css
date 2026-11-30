@@ -213,6 +213,10 @@
 
 .inspiration-characters .inspiration-card figcaption { margin-inline: auto; }
 
+.inspiration-characters .inspiration-gallery-group:first-child .inspiration-card--3 .inspiration-card-visual {
+  padding: 12% 15% 15%;
+}
+
 .inspiration-projects-frame {
   width: 93%;
   margin: 5cqw auto 0;
@@ -247,13 +251,22 @@
 .inspiration-projects-grid {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, .7fr) minmax(0, 1.55fr);
-  grid-template-areas: "poster poster video" "poster poster skull" "audio tower skull";
+  grid-template-areas:
+    "video video video"
+    "poster poster skull"
+    "audio tower skull";
   gap: .7em .45em;
   align-items: start;
 }
 
 .inspiration-projects .inspiration-card--1 { grid-area: poster; }
-.inspiration-projects .inspiration-card--2 { grid-area: video; }
+.inspiration-projects .inspiration-card--2 {
+  grid-area: video;
+  position: relative;
+  z-index: 2;
+  min-width: 0;
+  margin: .35rem .25rem .5rem;
+}
 .inspiration-projects .inspiration-card--3 { grid-area: skull; }
 .inspiration-projects .inspiration-card--4 { grid-area: audio; }
 .inspiration-projects .inspiration-card--5 { grid-area: tower; }
@@ -267,7 +280,12 @@
   height: auto;
 }
 
-.inspiration-projects .inspiration-card--2 video { aspect-ratio: 16 / 9; }
+.inspiration-projects .inspiration-card--2 video {
+  aspect-ratio: 16 / 9;
+  max-width: 100%;
+  object-fit: contain;
+  background: #171717;
+}
 .inspiration-projects .inspiration-card--3 .inspiration-card-visual { aspect-ratio: 4 / 5; }
 .inspiration-projects .inspiration-card--3 img {
   height: 100%;
