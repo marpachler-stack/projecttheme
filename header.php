@@ -8,10 +8,13 @@
     <?php wp_head(); ?>
 </head>
 
-<body <?php body_class(); ?>>
+<body <?php body_class( ! empty( $args['know_how'] ) ? 'know-how-page' : '' ); ?>>
 <?php wp_body_open(); ?>
 <div id="page" class="site">
 
+  <?php if ( ! empty( $args['know_how'] ) ) : ?>
+    <?php get_template_part( 'template-parts/components/know-how-nav' ); ?>
+  <?php else : ?>
   <header id="masthead" class="site-header">
     <div class="site-branding">
       <?php get_template_part( 'template-parts/components/logo' ); ?>
@@ -44,5 +47,6 @@
         ?>
     </nav><!-- #site-navigation -->
   </header><!-- #masthead -->
+  <?php endif; ?>
 
   <div id="content" class="site-content">

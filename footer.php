@@ -1,6 +1,9 @@
 
   </div><!-- #content -->
 
+  <?php if ( ! empty( $args['know_how'] ) ) : ?>
+    <?php get_template_part( 'template-parts/components/know-how-footer' ); ?>
+  <?php else : ?>
   <footer id="colophon" class="site-footer">
     <div class="footer-content container-lg">
       <div class="footer-logo">
@@ -17,6 +20,7 @@
       </div>
     </div>
   </footer><!-- #colophon -->
+  <?php endif; ?>
 </div><!-- #page -->
 
 <?php wp_footer(); ?>

@@ -1,0 +1,115 @@
+{
+  "key": "group_know_how_images",
+  "title": "Know How – Bilder",
+  "fields": [
+    {
+      "key": "field_know_how_tabletop_party",
+      "name": "know_how_tabletop_party",
+      "label": "Einstieg – Spielrunde",
+      "type": "image",
+      "return_format": "id",
+      "preview_size": "medium",
+      "library": "all",
+      "wrapper": {
+        "width": "33"
+      }
+    },
+    {
+      "key": "field_know_how_tabletop_map",
+      "name": "know_how_tabletop_map",
+      "label": "Einstieg – Spielkarte",
+      "type": "image",
+      "return_format": "id",
+      "preview_size": "medium",
+      "library": "all",
+      "wrapper": {
+        "width": "33"
+      }
+    },
+    {
+      "key": "field_know_how_tabletop_setup",
+      "name": "know_how_tabletop_setup",
+      "label": "Einstieg – Spielmaterial",
+      "type": "image",
+      "return_format": "id",
+      "preview_size": "medium",
+      "library": "all",
+      "wrapper": {
+        "width": "33"
+      }
+    },
+    {
+      "key": "field_know_how_classes",
+      "name": "know_how_classes",
+      "label": "Classes – Figur",
+      "type": "image",
+      "return_format": "id",
+      "preview_size": "medium",
+      "library": "all",
+      "wrapper": {
+        "width": "33"
+      }
+    },
+    {
+      "key": "field_know_how_races_dragonborn",
+      "name": "know_how_races_dragonborn",
+      "label": "Races – Drachenblütiger",
+      "type": "image",
+      "return_format": "id",
+      "preview_size": "medium",
+      "library": "all",
+      "wrapper": {
+        "width": "33"
+      }
+    },
+    {
+      "key": "field_know_how_races_adventurer",
+      "name": "know_how_races_adventurer",
+      "label": "Races – zweite Figur (Desktop)",
+      "type": "image",
+      "return_format": "id",
+      "preview_size": "medium",
+      "library": "all",
+      "wrapper": {
+        "width": "33"
+      }
+    },
+    {
+      "key": "field_know_how_combat",
+      "name": "know_how_combat",
+      "label": "Combat – Figur",
+      "type": "image",
+      "return_format": "id",
+      "preview_size": "medium",
+      "library": "all",
+      "wrapper": {
+        "width": "33"
+      }
+    },
+    {
+      "key": "field_know_how_roleplay",
+      "name": "know_how_roleplay",
+      "label": "Roleplay – Figur",
+      "type": "image",
+      "return_format": "id",
+      "preview_size": "medium",
+      "library": "all",
+      "wrapper": {
+        "width": "33"
+      }
+    }
+  ],
+  "location": [
+    [
+      {
+        "param": "page_template",
+        "operator": "==",
+        "value": "page-know-how.php"
+      }
+    ]
+  ],
+  "position": "normal",
+  "style": "default",
+  "active": true,
+  "modified": 1796054922
+}
