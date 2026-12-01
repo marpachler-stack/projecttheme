@@ -20,6 +20,20 @@
   background: var(--parchment-image) center / 100% 100% no-repeat;
 }
 
+/* Let illustrations sit between the parchment and its copy. */
+:is(.know-how-panel, .know-how-reminder, .equipment-panel, .inspiration-panel, .inspiration-campaign-story) {
+  isolation: auto;
+}
+
+:is(.know-how-panel, .know-how-reminder, .equipment-panel, .inspiration-panel, .inspiration-campaign-story)::before {
+  z-index: 0;
+}
+
+:is(.know-how-panel, .know-how-reminder, .equipment-panel, .inspiration-panel, .inspiration-campaign-story) > * {
+  position: relative;
+  z-index: 2;
+}
+
 .homepage-desktop__parchment,
 .starting-page-desktop__parchment,
 :is(.know-how-paper, .equipment-paper, .inspiration-paper)::before {

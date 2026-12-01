@@ -92,7 +92,6 @@
 }
 
 .inspiration-panel {
-  z-index: 1;
   width: 68%;
   margin-left: 8.8%;
   padding: 4cqw 6cqw 5cqw;
@@ -303,7 +302,6 @@
 .inspiration-projects audio { min-width: 0; max-width: 100%; }
 
 .inspiration-campaign-story {
-  z-index: 1;
   width: 82%;
   margin: 5cqw auto 0;
   padding: 6cqw 8cqw;
@@ -320,7 +318,7 @@
 
 .inspiration-party {
   position: relative;
-  z-index: 1;
+  z-index: 2;
   width: 61%;
   margin: 4cqw 0 0 7.5%;
 }
@@ -340,6 +338,7 @@
 
 .inspiration-figure {
   position: absolute;
+  z-index: 1;
   display: block;
   width: 44%;
   height: auto;

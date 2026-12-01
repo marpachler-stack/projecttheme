@@ -45,7 +45,6 @@
 
 .equipment-panel {
   position: relative;
-  z-index: 1;
   width: 81.33%;
   margin-inline: auto;
   padding: 4cqw 8cqw;
@@ -133,6 +132,7 @@
 
 .equipment-art {
   position: absolute;
+  z-index: 1;
   pointer-events: none;
 }
 
