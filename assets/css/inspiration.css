@@ -256,6 +256,8 @@
 }
 
 .inspiration-projects-grid {
+  position: relative;
+  z-index: 2;
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, .7fr) minmax(0, 1.55fr);
   grid-template-areas:
@@ -307,6 +309,16 @@
   padding: 6cqw 8cqw;
 }
 
+.inspiration-campaign {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  align-items: end;
+}
+
+.inspiration-campaign > :is(.inspiration-panel, .inspiration-campaign-story) {
+  grid-column: 1 / -1;
+}
+
 .inspiration-campaign-story h3 {
   font-size: clamp(1.625rem, 7.8cqw, 3.5rem);
 }
@@ -319,8 +331,7 @@
 .inspiration-party {
   position: relative;
   z-index: 2;
-  width: 61%;
-  margin: 4cqw 0 0 7.5%;
+  margin: 4cqw 0 0 7.5cqw;
 }
 
 .inspiration-party .inspiration-framed {
@@ -340,14 +351,14 @@
   position: absolute;
   z-index: 1;
   display: block;
-  width: 44%;
   height: auto;
   pointer-events: none;
 }
 
 .inspiration-campaign .inspiration-figure {
-  right: -7%;
-  bottom: 9.6cqw;
+  position: relative;
+  width: 80%;
+  justify-self: center;
 }
 
 .inspiration-recap {
@@ -363,8 +374,11 @@
 
 .inspiration-recap .inspiration-figure {
   bottom: -1cqw;
-  left: -6%;
-  width: 39%;
+  left: 2%;
+  width: 20%;
+  max-height: 100%;
+  object-fit: contain;
+  object-position: bottom;
 }
 
 .inspiration-page :is(a, audio, video, .inspiration-gallery):focus-visible {
@@ -456,7 +470,6 @@
   .inspiration-projects .inspiration-card figcaption { font-size: clamp(.8rem, 1.42cqw, 1.25rem); }
 
   .inspiration-campaign {
-    min-height: 121.52cqw;
     padding-bottom: 6cqw;
   }
 
@@ -470,8 +483,7 @@
 
   .inspiration-campaign-story h3 { font-size: 6.67cqw; }
   .inspiration-campaign-tagline { font-size: 1.8em; }
-  .inspiration-party { width: 56.2%; margin: 2.65cqw 0 0 7.58%; }
-  .inspiration-campaign .inspiration-figure { width: 58%; right: -8.2%; bottom: -4cqw; }
+  .inspiration-party { margin-top: 2.65cqw; }
 
   .inspiration-recap {
     min-height: 113.75cqw;
@@ -488,8 +500,7 @@
   }
 
   .inspiration-recap .inspiration-figure {
-    left: -2.85%;
     bottom: -.1cqw;
-    width: 39%;
+    width: 32%;
   }
 }
