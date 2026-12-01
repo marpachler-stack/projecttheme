@@ -45,6 +45,7 @@
 
 .equipment-panel {
   position: relative;
+  z-index: 1;
   width: 81.33%;
   margin-inline: auto;
   padding: 4cqw 8cqw;
@@ -104,12 +105,8 @@
   font-family: var(--theme-font-family-2);
 }
 
-.equipment-starter,
-.equipment-optional {
-  overflow: clip;
-}
-
 .equipment-starter {
+  z-index: 2;
   min-height: 97.33cqw;
   padding: 1.6cqw 0 12cqw;
 }
@@ -126,6 +123,7 @@
 }
 
 .equipment-optional {
+  z-index: 1;
   min-height: 120cqw;
   padding: 16.27cqw 0 19cqw;
 }
@@ -137,7 +135,6 @@
 
 .equipment-art {
   position: absolute;
-  z-index: 1;
   pointer-events: none;
 }
 
@@ -152,15 +149,17 @@
 }
 
 .equipment-art--dice-bowl {
+  z-index: 2;
   top: 6.4cqw;
-  left: 66%;
-  width: 30%;
+  left: 62.67%;
+  width: 34.4%;
 }
 
 .equipment-art--dice-spread {
+  z-index: 2;
   top: 61.8cqw;
-  left: 66%;
-  width: 30%;
+  left: 47.96%;
+  width: 46.16%;
   aspect-ratio: 173 / 140;
   overflow: hidden;
 }
@@ -175,13 +174,13 @@
 }
 
 .equipment-art--die-round { top: 13.87cqw; left: 15.2%; width: 13.6%; }
-.equipment-art--die-poly { top: 1.87cqw; left: 17%; width: 12%; }
-.equipment-art--die-square { top: 32.27cqw; left: 18%; width: 12%; }
+.equipment-art--die-poly { top: 1.87cqw; left: 34.93%; width: 15.2%; }
+.equipment-art--die-square { z-index: 2; top: 32.27cqw; left: 23.47%; width: 19.47%; }
 
 .equipment-art--die-crop {
   top: 45cqw;
-  left: 8%;
-  width: 15%;
+  left: 9.39%;
+  width: 18.75%;
   aspect-ratio: 70 / 61;
   overflow: hidden;
   transform: rotate(-20deg);
@@ -194,15 +193,17 @@
 }
 
 .equipment-art--horned-portrait {
-  bottom: 24cqw;
-  left: 3%;
-  width: 27%;
+  z-index: 2;
+  bottom: -6cqw;
+  left: 3.73%;
+  width: 38.93%;
 }
 
 .equipment-art--tiefling {
-  left: 10%;
-  bottom: 1cqw;
-  width: 21%;
+  z-index: 2;
+  right: -9%;
+  bottom: -22cqw;
+  width: 44.53%;
 }
 
 .equipment-glossary {
@@ -232,9 +233,10 @@
 
 .equipment-art--tavern {
   position: relative;
-  width: 65%;
+  z-index: 2;
+  width: 84.27%;
   aspect-ratio: 951 / 1200;
-  margin: -6cqw auto 0;
+  margin: -13cqw auto 0;
   overflow: hidden;
 }
 
@@ -356,12 +358,12 @@
   }
 
   .equipment-art--starter-kit img { height: 149.26%; }
-  .equipment-art--dice-bowl { top: 3.68cqw; left: 61%; width: 32%; }
+  .equipment-art--dice-bowl { top: 3.68cqw; left: 61.88%; width: 34.58%; }
 
   .equipment-art--dice-spread {
     top: 30.76cqw;
-    left: 59%;
-    width: 39%;
+    left: 27.64%;
+    width: 103.06%;
     aspect-ratio: 3 / 2;
     overflow: visible;
   }
@@ -378,12 +380,12 @@
   }
 
   .equipment-art--die-round { top: 6.32cqw; left: 14.65%; width: 12.85%; }
-  .equipment-art--die-poly { top: 2cqw; left: 29%; width: 13%; }
-  .equipment-art--die-square { top: 28.61cqw; left: 22%; width: 16%; }
+  .equipment-art--die-poly { top: -5.14cqw; left: 33.19%; width: 14.38%; }
+  .equipment-art--die-square { top: 28.61cqw; left: 22.57%; width: 18.26%; }
   .equipment-art--die-crop { top: 35.99cqw; left: 8.17%; width: 20.91%; }
 
-  .equipment-art--horned-portrait { bottom: 23cqw; left: 5%; width: 32%; }
-  .equipment-art--tiefling { bottom: 1cqw; left: 16%; width: 25%; }
+  .equipment-art--horned-portrait { bottom: -.55cqw; left: 5.42%; width: 46.6%; }
+  .equipment-art--tiefling { bottom: -21cqw; right: -9%; width: 49.24%; }
   .equipment-glossary { padding-top: 0; }
 
   .equipment-glossary .equipment-panel {
@@ -398,8 +400,15 @@
 
   .equipment-glossary dl { gap: 1.05cqw; }
   .equipment-glossary dt { font-size: clamp(1.2rem, 2.22cqw, 2rem); }
+  .equipment-art--tavern { width: 73.06%; margin-top: -27.5cqw; }
   .equipment-downloads { padding: 2.78cqw 5.56cqw 9.58cqw; }
   .equipment-downloads ul { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.22cqw; }
   .equipment-downloads li:first-child { grid-column: auto; width: auto; }
   .equipment-downloads a { min-height: 11.94cqw; }
+}
+
+@media (min-width: 768px) and (max-width: 1100px) {
+  .equipment-glossary .equipment-panel {
+    padding-bottom: 29cqw;
+  }
 }

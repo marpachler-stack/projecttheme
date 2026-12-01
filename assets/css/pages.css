@@ -497,8 +497,6 @@
 .project-highlight {
   position: relative;
   isolation: isolate;
-  display: flex;
-  flex-direction: column;
   width: min(100%, 64rem);
   min-height: clamp(33rem, 54vw, 38.25rem);
   margin-inline: auto;
@@ -539,6 +537,8 @@
 }
 
 .project-highlight__copy {
+  position: relative;
+  z-index: 2;
   width: 82%;
   margin: 0 auto;
   text-align: center;
@@ -572,10 +572,13 @@
 }
 
 .project-highlight__illustration {
+  position: absolute;
+  z-index: 1;
+  right: 8%;
+  bottom: 2.5%;
   width: 78%;
-  height: clamp(10rem, 24vw, 17rem);
-  margin: auto 8% 0.9rem auto;
-  padding-top: 1rem;
+  height: 45%;
+  margin: 0;
   pointer-events: none;
 }
 
@@ -608,8 +611,9 @@
   }
 
   .project-highlight__illustration {
+    right: 5%;
+    bottom: 1.5%;
     width: 90%;
-    height: 11rem;
-    margin-inline: auto;
+    height: 40%;
   }
 }

@@ -24,7 +24,6 @@
 
 .know-how-section {
   position: relative;
-  isolation: isolate;
   width: 86%;
   margin-inline: auto;
 }
@@ -95,7 +94,7 @@
 
 .know-how-resources {
   position: relative;
-  z-index: 2;
+  z-index: 1;
   width: 76%;
   margin-top: 4.1cqw;
 }
@@ -194,10 +193,10 @@
 }
 
 .know-how-art--classes {
-  position: relative;
-  z-index: 1;
-  width: 35%;
-  margin: -4cqw 0 0 auto;
+  position: absolute;
+  right: -1%;
+  bottom: 10cqw;
+  width: 45.3%;
 }
 
 .know-how-races .know-how-panel {
@@ -213,12 +212,20 @@
 }
 
 .know-how-races-art {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  align-items: end;
-  gap: 4%;
-  width: 78%;
-  margin: 3cqw auto 0;
+  position: relative;
+  height: 14cqw;
+}
+
+.know-how-races-art img {
+  position: absolute;
+  bottom: -5cqw;
+  width: 46.3%;
+}
+
+.know-how-races-art .know-how-art--races-adventurer {
+  right: -3%;
+  bottom: -16cqw;
+  width: 66.5%;
 }
 
 .know-how-races .know-how-resources {
@@ -245,14 +252,12 @@
 }
 
 .know-how-combat-extra {
-  display: grid;
-  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
-  align-items: end;
-  gap: 4%;
+  position: relative;
   margin-top: 5.5cqw;
 }
 
 .know-how-reminder {
+  width: 54%;
   padding: 4cqw 5%;
   font-size: var(--lead-size);
   line-height: 1.25;
@@ -270,7 +275,14 @@
 }
 
 .know-how-art--combat {
-  grid-column: 2;
+  position: absolute;
+  right: 0;
+  bottom: 6cqw;
+  width: 40.8%;
+}
+
+.know-how-combat .know-how-resources {
+  margin-top: -6cqw;
 }
 
 .know-how-roleplay .know-how-panel {
@@ -279,9 +291,8 @@
 
 .know-how-art--roleplay {
   position: relative;
-  z-index: 1;
-  width: 42%;
-  margin: -4cqw 0 0;
+  width: 54.3%;
+  margin: -21cqw 0 -3cqw -5%;
 }
 
 .know-how-roleplay .know-how-resources {
@@ -461,6 +472,15 @@
     padding-bottom: 19cqw;
   }
 
+  .know-how-classes .know-how-note {
+    max-width: 55%;
+  }
+
+  .know-how-art--classes {
+    width: 60%;
+    bottom: 15cqw;
+  }
+
   .know-how-races .know-how-glossary {
     padding-top: 4cqw;
   }
@@ -470,9 +490,12 @@
   }
 
   .know-how-races-art {
-    grid-template-columns: minmax(0, 1fr);
-    width: 44%;
-    margin-inline: 0;
+    height: 43cqw;
+  }
+
+  .know-how-races-art img {
+    bottom: -7cqw;
+    width: 48%;
   }
 
   .know-how-races-art .know-how-art--races-adventurer {
@@ -500,11 +523,23 @@
   }
 
   .know-how-reminder {
+    width: 71%;
+    padding: 4cqw 5%;
     font-size: var(--copy-size);
   }
 
   .know-how-reminder h3 {
     font-size: 1.2em;
+  }
+
+  .know-how-art--combat {
+    right: -7%;
+    bottom: -4cqw;
+    width: 40%;
+  }
+
+  .know-how-combat .know-how-resources {
+    margin-top: 0;
   }
 
   .know-how-roleplay .know-how-panel {
@@ -517,6 +552,11 @@
 
   .know-how-roleplay .know-how-lead {
     font-size: clamp(.9375rem, 3.2cqw, 1.25rem);
+  }
+
+  .know-how-art--roleplay {
+    width: 78%;
+    margin: -16cqw 0 0 -12%;
   }
 
   .know-how-header nav {
