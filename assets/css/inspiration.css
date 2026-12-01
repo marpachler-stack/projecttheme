@@ -24,7 +24,7 @@
 }
 
 .inspiration-page .know-how-header nav {
-  min-height: 14.4cqw;
+  min-height: 12cqw;
   padding-inline: 2.5%;
 }
 
@@ -372,7 +372,7 @@
 
 @media (min-width: 768px) {
   .inspiration-page .know-how-header nav {
-    min-height: min(10.97cqw, 158px);
+    min-height: min(9cqw, 130px);
     padding-inline: min(3.2%, 46px);
   }
 

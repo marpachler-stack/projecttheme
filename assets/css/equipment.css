@@ -18,7 +18,7 @@
 }
 
 .equipment-page .know-how-header nav {
-  min-height: 17.6cqw;
+  min-height: 14cqw;
   padding-inline: 2.13%;
 }
 
@@ -282,7 +282,7 @@
 
 @media (min-width: 768px) {
   .equipment-page .know-how-header nav {
-    min-height: 9.86cqw;
+    min-height: 8cqw;
     padding-inline: 3%;
   }
 

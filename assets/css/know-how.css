@@ -316,7 +316,7 @@
   align-items: center;
   justify-content: space-between;
   width: 100%;
-  min-height: 9.86cqw;
+  min-height: 8cqw;
   padding-inline: 3%;
 }
 
@@ -560,7 +560,7 @@
   }
 
   .know-how-header nav {
-    min-height: 13.5cqw;
+    min-height: 11cqw;
   }
 
   .know-how-header img {
