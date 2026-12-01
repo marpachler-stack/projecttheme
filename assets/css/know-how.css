@@ -24,6 +24,7 @@
 
 .know-how-section {
   position: relative;
+  isolation: isolate;
   width: 86%;
   margin-inline: auto;
 }
@@ -37,6 +38,7 @@
 }
 
 .know-how-panel {
+  z-index: 1;
   padding: 6.2cqw 8% 8cqw;
 }
 
@@ -257,6 +259,7 @@
 }
 
 .know-how-reminder {
+  z-index: 1;
   width: 54%;
   padding: 4cqw 5%;
   font-size: var(--lead-size);

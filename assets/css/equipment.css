@@ -106,7 +106,6 @@
 }
 
 .equipment-starter {
-  z-index: 2;
   min-height: 97.33cqw;
   padding: 1.6cqw 0 12cqw;
 }
@@ -123,7 +122,6 @@
 }
 
 .equipment-optional {
-  z-index: 1;
   min-height: 120cqw;
   padding: 16.27cqw 0 19cqw;
 }
@@ -149,14 +147,12 @@
 }
 
 .equipment-art--dice-bowl {
-  z-index: 2;
   top: 6.4cqw;
   left: 62.67%;
   width: 34.4%;
 }
 
 .equipment-art--dice-spread {
-  z-index: 2;
   top: 61.8cqw;
   left: 47.96%;
   width: 46.16%;
@@ -175,7 +171,7 @@
 
 .equipment-art--die-round { top: 13.87cqw; left: 15.2%; width: 13.6%; }
 .equipment-art--die-poly { top: 1.87cqw; left: 34.93%; width: 15.2%; }
-.equipment-art--die-square { z-index: 2; top: 32.27cqw; left: 23.47%; width: 19.47%; }
+.equipment-art--die-square { top: 32.27cqw; left: 23.47%; width: 19.47%; }
 
 .equipment-art--die-crop {
   top: 45cqw;
@@ -193,14 +189,12 @@
 }
 
 .equipment-art--horned-portrait {
-  z-index: 2;
   bottom: -6cqw;
   left: 3.73%;
   width: 38.93%;
 }
 
 .equipment-art--tiefling {
-  z-index: 2;
   right: -9%;
   bottom: -22cqw;
   width: 44.53%;
@@ -233,7 +227,6 @@
 
 .equipment-art--tavern {
   position: relative;
-  z-index: 2;
   width: 84.27%;
   aspect-ratio: 951 / 1200;
   margin: -13cqw auto 0;

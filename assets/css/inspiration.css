@@ -81,6 +81,7 @@
 .inspiration-section {
   display: flow-root;
   position: relative;
+  isolation: isolate;
   padding: 3.5cqw 0 6cqw;
   color: var(--theme-color-secondary);
   font: clamp(.9375rem, 3.7cqw, 1.5rem)/1.35 Optima, Candara, serif;
@@ -91,6 +92,7 @@
 }
 
 .inspiration-panel {
+  z-index: 1;
   width: 68%;
   margin-left: 8.8%;
   padding: 4cqw 6cqw 5cqw;
@@ -301,6 +303,7 @@
 .inspiration-projects audio { min-width: 0; max-width: 100%; }
 
 .inspiration-campaign-story {
+  z-index: 1;
   width: 82%;
   margin: 5cqw auto 0;
   padding: 6cqw 8cqw;
