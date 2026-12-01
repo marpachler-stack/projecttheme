@@ -24,7 +24,7 @@
 }
 
 .inspiration-page .know-how-header nav {
-  min-height: 12cqw;
+  min-height: 9.6cqw;
   padding-inline: 2.5%;
 }
 
@@ -46,14 +46,14 @@
 }
 
 .inspiration-nav-icon--home {
-  --icon-width: 12cqw;
+  --icon-width: 9.6cqw;
   --icon-ratio: 1015 / 902;
   --icon-left: -98.82%;
   --sprite-width: 403.55%;
 }
 
 .inspiration-nav-icon--know-how {
-  --icon-width: 11.7cqw;
+  --icon-width: 9.36cqw;
   --icon-ratio: 962 / 723;
   --icon-left: -223.18%;
   --icon-top: -13.97%;
@@ -62,13 +62,13 @@
 }
 
 .inspiration-nav-icon--equipment {
-  --icon-width: 9.4cqw;
+  --icon-width: 7.52cqw;
   --icon-ratio: 94 / 111;
   --sprite-width: 533.28%;
 }
 
 .inspiration-nav-icon--inspiration {
-  --icon-width: 10.4cqw;
+  --icon-width: 8.32cqw;
   --icon-ratio: 108 / 128;
   --icon-left: -436.83%;
   --sprite-width: 536.83%;
@@ -372,14 +372,14 @@
 
 @media (min-width: 768px) {
   .inspiration-page .know-how-header nav {
-    min-height: min(9cqw, 130px);
+    min-height: min(7.2cqw, 104px);
     padding-inline: min(3.2%, 46px);
   }
 
-  .inspiration-nav-icon--home { --icon-width: min(9.23cqw, 133px); }
-  .inspiration-nav-icon--know-how { --icon-width: min(9.93cqw, 143px); }
-  .inspiration-nav-icon--equipment { --icon-width: min(6.53cqw, 94px); }
-  .inspiration-nav-icon--inspiration { --icon-width: min(7.5cqw, 108px); }
+  .inspiration-nav-icon--home { --icon-width: min(7.38cqw, 106.4px); }
+  .inspiration-nav-icon--know-how { --icon-width: min(7.94cqw, 114.4px); }
+  .inspiration-nav-icon--equipment { --icon-width: min(5.22cqw, 75.2px); }
+  .inspiration-nav-icon--inspiration { --icon-width: min(6cqw, 86.4px); }
   .inspiration-page #colophon { min-height: min(6.875cqw, 99px); }
   .inspiration-page #colophon .know-how-social { gap: min(1cqw, 12px); }
   .inspiration-page #colophon .know-how-social img { width: min(5cqw, 72px); }

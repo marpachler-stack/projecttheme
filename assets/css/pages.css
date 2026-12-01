@@ -144,14 +144,14 @@
 
 @media (max-width: 767px) {
   .welcome-page .know-how-header nav {
-    min-height: 14cqw;
+    min-height: 11.2cqw;
     padding-inline: 2%;
   }
 
-  .welcome-page .know-how-header .know-how-nav-home { width: 12cqw; }
-  .welcome-page .know-how-header .know-how-nav-know-how { width: 10.67cqw; }
-  .welcome-page .know-how-header .know-how-nav-equipment { width: 9.87cqw; }
-  .welcome-page .know-how-header .know-how-nav-inspiration { width: 10.13cqw; }
+  .welcome-page .know-how-header .know-how-nav-home { width: 9.6cqw; }
+  .welcome-page .know-how-header .know-how-nav-know-how { width: 8.54cqw; }
+  .welcome-page .know-how-header .know-how-nav-equipment { width: 7.9cqw; }
+  .welcome-page .know-how-header .know-how-nav-inspiration { width: 8.1cqw; }
 
   .homepage-desktop {
     min-height: 233.07cqw;

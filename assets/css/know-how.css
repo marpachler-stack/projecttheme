@@ -316,7 +316,7 @@
   align-items: center;
   justify-content: space-between;
   width: 100%;
-  min-height: 8cqw;
+  min-height: 6.4cqw;
   padding-inline: 3%;
 }
 
@@ -338,12 +338,12 @@
 .know-how-header img {
   display: block;
   height: auto;
-  width: 7.7cqw;
+  width: 6.16cqw;
 }
 
-.know-how-header .know-how-nav-know-how { width: 8.2cqw; }
-.know-how-header .know-how-nav-equipment { width: 6.2cqw; }
-.know-how-header .know-how-nav-inspiration { width: 7.2cqw; }
+.know-how-header .know-how-nav-know-how { width: 6.56cqw; }
+.know-how-header .know-how-nav-equipment { width: 4.96cqw; }
+.know-how-header .know-how-nav-inspiration { width: 5.76cqw; }
 
 .know-how-footer {
   display: grid;
@@ -560,16 +560,16 @@
   }
 
   .know-how-header nav {
-    min-height: 11cqw;
+    min-height: 8.8cqw;
   }
 
   .know-how-header img {
-    width: 10cqw;
+    width: 8cqw;
   }
 
-  .know-how-header .know-how-nav-know-how { width: 10.5cqw; }
-  .know-how-header .know-how-nav-equipment { width: 8.5cqw; }
-  .know-how-header .know-how-nav-inspiration { width: 9.5cqw; }
+  .know-how-header .know-how-nav-know-how { width: 8.4cqw; }
+  .know-how-header .know-how-nav-equipment { width: 6.8cqw; }
+  .know-how-header .know-how-nav-inspiration { width: 7.6cqw; }
 
   .know-how-footer {
     grid-template-columns: 1fr 2fr 1fr;
