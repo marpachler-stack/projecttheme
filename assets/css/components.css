@@ -5,6 +5,42 @@
   display: block;
 }
 
+/* Parchment */
+:is(.know-how-paper, .equipment-paper, .inspiration-paper) {
+  position: relative;
+  isolation: isolate;
+}
+
+:is(.know-how-paper, .equipment-paper, .inspiration-paper)::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: var(--parchment-image) center / 100% 100% no-repeat;
+}
+
+.homepage-desktop__parchment,
+.starting-page-desktop__parchment,
+:is(.know-how-paper, .equipment-paper, .inspiration-paper)::before {
+  clip-path: polygon(
+    1.4% 1.1%, 4% .3%, 8% 1%, 12% .5%, 17% 1.4%, 22% .8%,
+    28% 1.1%, 34% .2%, 39% .7%, 44% .4%, 50% 1.2%, 55% .6%,
+    61% 1.1%, 67% .3%, 72% .7%, 77% .2%, 83% 1%, 89% .4%,
+    94% 1.3%, 97.7% .6%, 99% 2.4%, 99.6% 6%, 99% 11%,
+    99.8% 16%, 99.3% 22%, 99.6% 28%, 98.8% 34%, 99.3% 40%,
+    99% 46%, 99.8% 51%, 99.2% 57%, 99.6% 64%, 98.9% 70%,
+    99.2% 76%, 99.8% 82%, 99% 88%, 99.5% 94%, 98.6% 98.2%,
+    96% 99.1%, 92% 98.5%, 88% 99.4%, 82% 98.9%, 77% 99.8%,
+    72% 99.2%, 66% 99.6%, 61% 98.5%, 56% 99.1%, 51% 98.8%,
+    45% 99.7%, 40% 99.3%, 34% 99.6%, 29% 98.7%, 24% 99.2%,
+    19% 98.9%, 14% 99.6%, 8% 99.1%, 4% 99.8%, 1.5% 98.6%,
+    .4% 95%, .9% 90%, .2% 85%, 1% 79%, .6% 73%, 1.2% 68%,
+    .5% 62%, .8% 56%, .2% 50%, .9% 45%, .4% 39%, 1.1% 33%,
+    .6% 27%, .9% 21%, .3% 16%, .8% 11%, .3% 6%
+  );
+}
+
 /*** Button ***/
 
 .btn-primary,

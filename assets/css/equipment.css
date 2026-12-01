@@ -40,7 +40,7 @@
 }
 
 .equipment-paper {
-  background: var(--equipment-paper) center / 100% 100% no-repeat;
+  --parchment-image: var(--equipment-paper);
 }
 
 .equipment-panel {

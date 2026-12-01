@@ -33,7 +33,7 @@
 }
 
 .know-how-paper {
-  background: var(--paper) center / 100% 100% no-repeat;
+  --parchment-image: var(--paper);
 }
 
 .know-how-panel {

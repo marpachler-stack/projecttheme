@@ -87,7 +87,7 @@
 }
 
 .inspiration-paper {
-  background: var(--inspiration-paper) center / 100% 100% no-repeat;
+  --parchment-image: var(--inspiration-paper);
 }
 
 .inspiration-panel {
