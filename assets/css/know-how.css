@@ -343,7 +343,7 @@
 
 .know-how-header .know-how-nav-know-how { width: 6.56cqw; }
 .know-how-header .know-how-nav-equipment { width: 4.96cqw; }
-.know-how-header .know-how-nav-inspiration { width: 5.76cqw; }
+.know-how-header .know-how-nav-inspiration { width: 5.18cqw; }
 
 .know-how-footer {
   display: grid;
@@ -569,7 +569,7 @@
 
   .know-how-header .know-how-nav-know-how { width: 8.4cqw; }
   .know-how-header .know-how-nav-equipment { width: 6.8cqw; }
-  .know-how-header .know-how-nav-inspiration { width: 7.6cqw; }
+  .know-how-header .know-how-nav-inspiration { width: 6.84cqw; }
 
   .know-how-footer {
     grid-template-columns: 1fr 2fr 1fr;
