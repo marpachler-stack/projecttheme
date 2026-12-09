@@ -32,6 +32,10 @@ include( 'configure/acf.php' );
 
 include( 'configure/plugins.php' );
 
+// LEGAL PAGES
+
+include( 'configure/legal-pages.php' );
+
 // HOOKS ADMIN
 
 if(is_admin()) {
