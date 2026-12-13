@@ -5,7 +5,7 @@
 $slots = [
   'intro' => [],
   'starter' => ['starter-kit', 'dice-bowl', 'dice-spread'],
-  'optional' => ['horned-portrait', 'tiefling', 'die-round', 'die-poly', 'die-square', 'die-crop'],
+  'optional' => ['tiefling', 'die-round', 'die-poly', 'die-square', 'die-crop'],
   'glossary' => ['tavern'],
   'downloads' => [],
 ];

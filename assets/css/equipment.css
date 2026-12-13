@@ -205,16 +205,6 @@
   max-width: none;
 }
 
-.equipment-art--horned-portrait {
-  bottom: -6cqw;
-  left: 3.73%;
-  width: 38.93%;
-}
-
-.equipment-art--horned-portrait img {
-  filter: contrast(1.12) brightness(1.02);
-}
-
 .equipment-art--tiefling {
   z-index: 2;
   right: -9%;
@@ -401,7 +391,6 @@
   .equipment-art--die-square { top: 28.61cqw; left: 22.57%; width: 18.26%; }
   .equipment-art--die-crop { top: 35.99cqw; left: 8.17%; width: 20.91%; }
 
-  .equipment-art--horned-portrait { bottom: -.55cqw; left: 5.42%; width: 46.6%; }
   .equipment-art--tiefling { bottom: -21cqw; right: -9%; width: 49.24%; }
   .equipment-glossary { padding-top: 0; }
 
