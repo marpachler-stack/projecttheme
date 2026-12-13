@@ -241,9 +241,7 @@
 }
 
 .know-how-races-art .know-how-art--races-dragonborn {
-  left: 50%;
   bottom: -3.4cqw;
-  transform: translateX(-50%);
 }
 
 .know-how-races-art .know-how-art--races-adventurer {
@@ -540,9 +538,7 @@
   }
 
   .know-how-races-art .know-how-art--races-dragonborn {
-    left: 50%;
-    bottom: -3.4cqw;
-    transform: translateX(-50%);
+    bottom: -3cqw;
   }
 
   .know-how-races-art .know-how-art--races-adventurer {
