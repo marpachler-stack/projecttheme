@@ -45,10 +45,23 @@
 
 .equipment-panel {
   position: relative;
-  z-index: 3;
+  isolation: auto;
   width: 81.33%;
   margin-inline: auto;
   padding: 4cqw 8cqw;
+}
+
+.equipment-panel::before {
+  z-index: 0;
+}
+
+.equipment-panel > * {
+  position: relative;
+  z-index: 2;
+}
+
+.equipment-section .equipment-art {
+  z-index: 1;
 }
 
 .equipment-panel h1,
