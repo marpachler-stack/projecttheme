@@ -37,7 +37,15 @@
 }
 
 .know-how-panel {
+  position: relative;
+  z-index: 2;
   padding: 6.2cqw 8% 8cqw;
+}
+
+.know-how-section > .know-how-art,
+.know-how-races-art .know-how-art,
+.know-how-combat-extra > .know-how-art {
+  z-index: 1;
 }
 
 .know-how-section h1,
@@ -94,7 +102,7 @@
 
 .know-how-resources {
   position: relative;
-  z-index: 1;
+  z-index: 2;
   width: 76%;
   margin-top: 4.1cqw;
 }
@@ -257,6 +265,8 @@
 }
 
 .know-how-reminder {
+  position: relative;
+  z-index: 2;
   width: 54%;
   padding: 4cqw 5%;
   font-size: var(--lead-size);

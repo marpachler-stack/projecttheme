@@ -91,6 +91,7 @@
 }
 
 .inspiration-panel {
+  z-index: 2;
   width: 68%;
   margin-left: 8.8%;
   padding: 4cqw 6cqw 5cqw;
@@ -301,6 +302,8 @@
 .inspiration-projects audio { min-width: 0; max-width: 100%; }
 
 .inspiration-campaign-story {
+  position: relative;
+  z-index: 2;
   width: 82%;
   margin: 5cqw auto 0;
   padding: 6cqw 8cqw;
@@ -337,6 +340,7 @@
 
 .inspiration-figure {
   position: absolute;
+  z-index: 1;
   display: block;
   width: 44%;
   height: auto;
@@ -363,6 +367,11 @@
   bottom: -1cqw;
   left: -6%;
   width: 39%;
+}
+
+.inspiration-card figcaption {
+  position: relative;
+  z-index: 2;
 }
 
 .inspiration-page :is(a, audio, video, .inspiration-gallery):focus-visible {
