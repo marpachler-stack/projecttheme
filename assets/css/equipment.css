@@ -206,10 +206,26 @@
 }
 
 .equipment-art--horned-portrait {
-  z-index: 2;
   bottom: -6cqw;
   left: 3.73%;
   width: 38.93%;
+}
+
+.equipment-art--horned-portrait img {
+  filter: contrast(1.12) brightness(1.02);
+}
+
+.equipment-art--horned-portrait::after {
+  content: "";
+  position: absolute;
+  z-index: 2;
+  right: -1%;
+  bottom: 0;
+  left: -1%;
+  height: 5%;
+  background: var(--equipment-paper) center bottom / 100% 100% no-repeat;
+  clip-path: polygon(0 35%, 9% 25%, 19% 39%, 30% 23%, 43% 36%, 55% 21%, 68% 37%, 81% 24%, 91% 35%, 100% 27%, 100% 100%, 0 100%);
+  pointer-events: none;
 }
 
 .equipment-art--tiefling {

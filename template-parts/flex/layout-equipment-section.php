@@ -38,19 +38,12 @@ $heading = wp_unique_id('equipment-heading-');
 $heading_tag = is_page('equipment') && 1 === (int) get_row_index() ? 'h1' : 'h2';
 $artwork = array_column(get_sub_field('artwork') ?: [], 'image', 'slot');
 $render_art = static function ($slot) use ($artwork) {
-  if ('horned-portrait' === $slot) {
-    $image = sprintf(
-      '<img src="%s" alt="" loading="lazy" decoding="async">',
-      esc_url(get_theme_file_uri('/assets/images/equipment/horned-portrait.svg'))
-    );
-  } else {
-    $id = (int) ($artwork[$slot] ?? 0);
-    $image = wp_get_attachment_image($id, 'full', false, [
-      'alt' => in_array($slot, ['starter-kit', 'dice-bowl'], true) ? get_post_meta($id, '_wp_attachment_image_alt', true) : '',
-      'loading' => 'lazy',
-      'sizes' => '(max-width: 767px) 85vw, (max-width: 1440px) 75vw, 1080px',
-    ]);
-  }
+  $id = (int) ($artwork[$slot] ?? 0);
+  $image = wp_get_attachment_image($id, 'full', false, [
+    'alt' => in_array($slot, ['starter-kit', 'dice-bowl'], true) ? get_post_meta($id, '_wp_attachment_image_alt', true) : '',
+    'loading' => 'lazy',
+    'sizes' => '(max-width: 767px) 85vw, (max-width: 1440px) 75vw, 1080px',
+  ]);
   if ($image) {
     printf('<div class="equipment-art equipment-art--%s">%s</div>', esc_attr($slot), $image);
   }
