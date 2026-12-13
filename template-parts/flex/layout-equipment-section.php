@@ -5,8 +5,8 @@
 $slots = [
   'intro' => [],
   'starter' => ['starter-kit', 'dice-bowl', 'dice-spread'],
-  'optional' => ['tiefling', 'die-round', 'die-poly', 'die-square', 'die-crop'],
-  'glossary' => ['tavern'],
+  'optional' => ['die-round', 'die-poly', 'die-square', 'die-crop'],
+  'glossary' => ['tiefling', 'tavern'],
   'downloads' => [],
 ];
 $variant = get_sub_field('variant');

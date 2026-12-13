@@ -97,7 +97,7 @@ $render_card = static function ($card, $position, $framed) {
     </figure>
   <?php endif; ?>
 
-  <?php if (in_array($variant, ['campaign', 'recap'], true)) :
+  <?php if ('recap' === $variant) :
     $figure = (int) get_sub_field('figure');
     if ($figure) {
       echo wp_get_attachment_image($figure, 'large', false, ['alt' => '', 'loading' => 'lazy', 'class' => 'inspiration-figure']);

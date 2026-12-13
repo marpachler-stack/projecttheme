@@ -208,7 +208,7 @@
 .equipment-art--tiefling {
   z-index: 1;
   right: 0;
-  bottom: -1cqw;
+  bottom: calc(100% - 4.27cqw);
   width: 44.53%;
 }
 
@@ -392,7 +392,7 @@
   .equipment-art--die-square { top: 28.61cqw; left: 22.57%; width: 18.26%; }
   .equipment-art--die-crop { top: 35.99cqw; left: 8.17%; width: 20.91%; }
 
-  .equipment-art--tiefling { bottom: 0; right: 0; width: 49.24%; }
+  .equipment-art--tiefling { bottom: 100%; right: 0; width: 49.24%; }
   .equipment-glossary { padding-top: 0; }
 
   .equipment-glossary .equipment-panel {
