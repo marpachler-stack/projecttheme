@@ -214,7 +214,7 @@
   position: absolute;
   right: -1%;
   bottom: 10cqw;
-  width: 45.3%;
+  width: 34%;
 }
 
 .know-how-races .know-how-panel {
@@ -238,6 +238,10 @@
   position: absolute;
   bottom: -5cqw;
   width: 46.3%;
+}
+
+.know-how-races-art .know-how-art--races-dragonborn {
+  bottom: 14cqw;
 }
 
 .know-how-races-art .know-how-art--races-adventurer {
@@ -497,7 +501,7 @@
   }
 
   .know-how-art--classes {
-    width: 60%;
+    width: 46%;
     bottom: 15cqw;
   }
 
@@ -516,6 +520,10 @@
   .know-how-races-art img {
     bottom: -7cqw;
     width: 48%;
+  }
+
+  .know-how-races-art .know-how-art--races-dragonborn {
+    bottom: 43cqw;
   }
 
   .know-how-races-art .know-how-art--races-adventurer {
