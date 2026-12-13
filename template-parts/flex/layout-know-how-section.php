@@ -65,7 +65,7 @@ $artwork_wrapper = [
 
   <?php if ($links) : ?>
     <div class="know-how-resources">
-      <h3 class="know-how-paper"><?php echo esc_html(get_sub_field('links_heading') ?: 'Links'); ?></h3>
+      <h3 class="know-how-paper"><span><?php echo esc_html(get_sub_field('links_heading') ?: 'Links'); ?></span></h3>
       <ul>
         <?php foreach ($links as $link) : ?>
           <li><a class="know-how-paper" href="<?php echo esc_url($link['url']); ?>"<?php if ('_blank' === ($link['target'] ?? '')) echo ' target="_blank" rel="noopener"'; ?>><?php echo esc_html($link['title']); ?></a></li>

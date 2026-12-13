@@ -253,7 +253,22 @@
 }
 
 .know-how-races .know-how-resources {
+  z-index: auto;
   margin-top: 3.4cqw;
+}
+
+.know-how-races .know-how-resources h3.know-how-paper {
+  isolation: auto;
+  z-index: auto;
+}
+
+.know-how-races .know-how-resources h3::before {
+  z-index: 0;
+}
+
+.know-how-races .know-how-resources h3 > span {
+  position: relative;
+  z-index: 2;
 }
 
 .know-how-article h3,
@@ -526,7 +541,7 @@
 
   .know-how-races-art .know-how-art--races-dragonborn {
     left: 50%;
-    bottom: -3cqw;
+    bottom: -3.4cqw;
     transform: translateX(-50%);
   }
 

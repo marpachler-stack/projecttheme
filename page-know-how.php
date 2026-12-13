@@ -57,7 +57,7 @@ $render_resources = static function ($topic) use ($page_id, $page_text) {
   }
   ?>
   <div class="know-how-resources">
-    <h3 class="know-how-paper"><?php echo esc_html($page_text('links_heading')); ?></h3>
+    <h3 class="know-how-paper"><span><?php echo esc_html($page_text('links_heading')); ?></span></h3>
     <ul>
       <?php foreach ($links as $link) : ?>
         <li>
