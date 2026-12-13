@@ -24,7 +24,7 @@
 }
 
 .inspiration-page .know-how-header nav {
-  min-height: 9.6cqw;
+  min-height: 8cqw;
   padding-inline: 2.5%;
 }
 
@@ -46,14 +46,14 @@
 }
 
 .inspiration-nav-icon--home {
-  --icon-width: 9.6cqw;
+  --icon-width: 8cqw;
   --icon-ratio: 1015 / 902;
   --icon-left: -98.82%;
   --sprite-width: 403.55%;
 }
 
 .inspiration-nav-icon--know-how {
-  --icon-width: 9.36cqw;
+  --icon-width: 7.8cqw;
   --icon-ratio: 962 / 723;
   --icon-left: -223.18%;
   --icon-top: -13.97%;
@@ -62,21 +62,21 @@
 }
 
 .inspiration-nav-icon--equipment {
-  --icon-width: 7.52cqw;
+  --icon-width: 6.25cqw;
   --icon-ratio: 94 / 111;
   --sprite-width: 533.28%;
 }
 
 .inspiration-nav-icon--inspiration {
-  --icon-width: 7.49cqw;
+  --icon-width: 6.2cqw;
   --icon-ratio: 108 / 128;
   --icon-left: -436.83%;
   --sprite-width: 536.83%;
 }
 
-.inspiration-page #colophon { min-height: 14.4cqw; }
-.inspiration-page #colophon .know-how-social { gap: 2cqw; }
-.inspiration-page #colophon .know-how-social img { width: 6.4cqw; }
+.inspiration-page #colophon { min-height: 12cqw; }
+.inspiration-page #colophon .know-how-social { gap: 1.7cqw; }
+.inspiration-page #colophon .know-how-social img { width: 5.3cqw; }
 
 .inspiration-section {
   display: flow-root;
@@ -393,17 +393,17 @@
 
 @media (min-width: 768px) {
   .inspiration-page .know-how-header nav {
-    min-height: min(7.2cqw, 104px);
+    min-height: min(6cqw, 87px);
     padding-inline: min(3.2%, 46px);
   }
 
-  .inspiration-nav-icon--home { --icon-width: min(7.38cqw, 106.4px); }
-  .inspiration-nav-icon--know-how { --icon-width: min(7.94cqw, 114.4px); }
-  .inspiration-nav-icon--equipment { --icon-width: min(5.22cqw, 75.2px); }
-  .inspiration-nav-icon--inspiration { --icon-width: min(5.4cqw, 77.76px); }
-  .inspiration-page #colophon { min-height: min(6.875cqw, 99px); }
+  .inspiration-nav-icon--home { --icon-width: min(6.15cqw, 89px); }
+  .inspiration-nav-icon--know-how { --icon-width: min(6.62cqw, 95px); }
+  .inspiration-nav-icon--equipment { --icon-width: min(4.35cqw, 62px); }
+  .inspiration-nav-icon--inspiration { --icon-width: min(4.5cqw, 64px); }
+  .inspiration-page #colophon { min-height: min(5.7cqw, 82px); }
   .inspiration-page #colophon .know-how-social { gap: min(1cqw, 12px); }
-  .inspiration-page #colophon .know-how-social img { width: min(5cqw, 72px); }
+  .inspiration-page #colophon .know-how-social img { width: min(4.2cqw, 60px); }
 
   .inspiration-section {
     padding: 3.6cqw 0 5cqw;

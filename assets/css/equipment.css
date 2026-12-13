@@ -18,25 +18,25 @@
 }
 
 .equipment-page .know-how-header nav {
-  min-height: 11.2cqw;
+  min-height: 9.3cqw;
   padding-inline: 2.13%;
 }
 
-.equipment-page .know-how-header .know-how-nav-home { width: 9.6cqw; }
-.equipment-page .know-how-header .know-how-nav-know-how { width: 8.54cqw; }
-.equipment-page .know-how-header .know-how-nav-equipment { width: 7.9cqw; }
-.equipment-page .know-how-header .know-how-nav-inspiration { width: 7.29cqw; }
+.equipment-page .know-how-header .know-how-nav-home { width: 8cqw; }
+.equipment-page .know-how-header .know-how-nav-know-how { width: 7.1cqw; }
+.equipment-page .know-how-header .know-how-nav-equipment { width: 6.55cqw; }
+.equipment-page .know-how-header .know-how-nav-inspiration { width: 6.05cqw; }
 
 .equipment-page #colophon {
-  min-height: 16.53cqw;
+  min-height: 13.8cqw;
 }
 
 .equipment-page #colophon .know-how-social {
-  gap: 3.2cqw;
+  gap: 2.7cqw;
 }
 
 .equipment-page #colophon .know-how-social img {
-  width: 6.4cqw;
+  width: 5.3cqw;
 }
 
 .equipment-paper {
@@ -206,7 +206,7 @@
 }
 
 .equipment-art--tiefling {
-  z-index: 2;
+  z-index: 1;
   right: 0;
   bottom: -1cqw;
   width: 44.53%;
@@ -290,17 +290,17 @@
 
 @media (min-width: 768px) {
   .equipment-page .know-how-header nav {
-    min-height: 6.4cqw;
+    min-height: 5.2cqw;
     padding-inline: 3%;
   }
 
-  .equipment-page .know-how-header .know-how-nav-home { width: 6.16cqw; }
-  .equipment-page .know-how-header .know-how-nav-know-how { width: 6.56cqw; }
-  .equipment-page .know-how-header .know-how-nav-equipment { width: 4.96cqw; }
-  .equipment-page .know-how-header .know-how-nav-inspiration { width: 5.18cqw; }
-  .equipment-page #colophon { min-height: 6.875cqw; }
+  .equipment-page .know-how-header .know-how-nav-home { width: 5.1cqw; }
+  .equipment-page .know-how-header .know-how-nav-know-how { width: 5.45cqw; }
+  .equipment-page .know-how-header .know-how-nav-equipment { width: 4.1cqw; }
+  .equipment-page .know-how-header .know-how-nav-inspiration { width: 4.3cqw; }
+  .equipment-page #colophon { min-height: 5.7cqw; }
   .equipment-page #colophon .know-how-social { gap: min(1cqw, 12px); }
-  .equipment-page #colophon .know-how-social img { width: min(5cqw, 72px); }
+  .equipment-page #colophon .know-how-social img { width: min(4.2cqw, 60px); }
 
   .equipment-section {
     font-size: clamp(1.1rem, 2.22cqw, 2rem);
