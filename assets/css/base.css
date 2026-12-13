@@ -2,9 +2,13 @@
  * Base
  */
 *,
-*:hover,
-*:focus {
+*:hover {
   outline: 0;
+}
+
+:focus-visible {
+  outline: 3px solid var(--theme-color-quarterery);
+  outline-offset: 3px;
 }
 
 .transition {

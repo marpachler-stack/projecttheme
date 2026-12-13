@@ -18,9 +18,7 @@ foreach (['welcome_design' => 'welcome-page', 'know_how' => 'know-how-page', 'st
 ?>
 <body <?php body_class($design_classes); ?>>
 <?php wp_body_open(); ?>
-<?php if ($design_classes) : ?>
   <a class="project-skip-link visually-hidden-focusable" href="#main"><?php esc_html_e( 'Skip to content', 'textdomaintomodify' ); ?></a>
-<?php endif; ?>
 <div id="page" class="site">
 
   <?php if ( ! empty( $args['know_how'] ) || ! empty( $args['welcome_design'] ) || ! empty($args['equipment_design']) || ! empty($args['inspiration_design']) ) : ?>
