@@ -241,6 +241,8 @@
   margin: 5cqw auto 0;
   height: 117cqw;
   padding: 0;
+  overflow-x: auto;
+  overflow-y: hidden;
 }
 
 .inspiration-projects-frame::after {
@@ -270,7 +272,8 @@
 .inspiration-projects-grid {
   display: grid;
   height: 100%;
-  grid-template-columns: minmax(0, 1fr) minmax(0, .7fr) minmax(0, 1.55fr);
+  min-width: 843px;
+  grid-template-columns: minmax(281px, 1fr) minmax(281px, .7fr) minmax(281px, 1.55fr);
   grid-template-rows: .8fr 1.2fr 1fr;
   grid-template-areas:
     "video video video"
@@ -299,6 +302,7 @@
 
 .inspiration-projects .inspiration-card :is(img, video) {
   height: 100%;
+  min-width: 281px;
   object-fit: cover;
 }
 
@@ -468,7 +472,7 @@
   }
 
   .inspiration-projects-grid {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr) minmax(0, 2.25fr);
+    grid-template-columns: minmax(281px, 1fr) minmax(281px, 1.35fr) minmax(281px, 2.25fr);
     grid-template-areas: "poster poster video" "poster poster skull" "audio tower skull";
     gap: .8cqw 1.25cqw;
   }
