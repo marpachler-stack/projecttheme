@@ -239,8 +239,8 @@
 .inspiration-projects-frame {
   width: 93%;
   margin: 5cqw auto 0;
-  min-height: 117cqw;
-  padding: 9cqw 9cqw 10cqw;
+  height: 117cqw;
+  padding: 0;
 }
 
 .inspiration-projects-frame::after {
@@ -269,13 +269,15 @@
 
 .inspiration-projects-grid {
   display: grid;
+  height: 100%;
   grid-template-columns: minmax(0, 1fr) minmax(0, .7fr) minmax(0, 1.55fr);
+  grid-template-rows: .8fr 1.2fr 1fr;
   grid-template-areas:
     "video video video"
     "poster poster skull"
     "audio tower skull";
   gap: .7em .45em;
-  align-items: start;
+  align-items: stretch;
 }
 
 .inspiration-projects .inspiration-card--1 { grid-area: poster; }
@@ -284,7 +286,7 @@
   position: relative;
   z-index: 2;
   min-width: 0;
-  margin: .35rem .25rem .5rem;
+  margin: 0;
 }
 .inspiration-projects .inspiration-card--3 { grid-area: skull; }
 .inspiration-projects .inspiration-card--4 { grid-area: audio; }
@@ -296,13 +298,15 @@
 }
 
 .inspiration-projects .inspiration-card :is(img, video) {
-  height: auto;
+  height: 100%;
+  object-fit: cover;
 }
 
 .inspiration-projects .inspiration-card--2 video {
   aspect-ratio: 16 / 9;
   max-width: 100%;
-  object-fit: contain;
+  height: 100%;
+  object-fit: cover;
   background: #171717;
 }
 .inspiration-projects .inspiration-card--3 .inspiration-card-visual { aspect-ratio: 4 / 5; }
@@ -458,9 +462,9 @@
 
   .inspiration-projects-frame {
     width: 86.3%;
-    min-height: 111cqw;
+    height: 111cqw;
     margin-top: 2.55cqw;
-    padding: 8cqw 8.4cqw 10cqw;
+    padding: 0;
   }
 
   .inspiration-projects-grid {
@@ -469,7 +473,7 @@
     gap: .8cqw 1.25cqw;
   }
 
-  .inspiration-projects .inspiration-card--3 { grid-area: skull; width: 76%; justify-self: end; }
+  .inspiration-projects .inspiration-card--3 { grid-area: skull; width: 100%; justify-self: stretch; }
   .inspiration-projects .inspiration-card--3 .inspiration-card-visual { aspect-ratio: 2268 / 4032; }
 
   .inspiration-projects .inspiration-card figcaption { font-size: clamp(.8rem, 1.42cqw, 1.25rem); }
