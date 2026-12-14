@@ -32,6 +32,9 @@ if (is_page(['privacy-policy', 'legal-notice'])) {
   $page_args['active'] = 'legal';
   $page_args['legal_page'] = true;
 }
+if (is_page('legal-notice')) {
+  $page_args['legal_notice_page'] = true;
+}
 get_header(null, $page_args); ?>
 
 <main id="main" class="site-main">
