@@ -77,9 +77,10 @@ $render_card = static function ($card, $position, $framed) {
       <?php endforeach; ?>
     </div>
   <?php elseif ('projects' === $variant && $cards) : ?>
-    <div class="inspiration-projects-frame" tabindex="0" role="region" aria-label="<?php echo esc_attr($title); ?>">
+    <div class="inspiration-projects-frame inspiration-framed">
+      <div class="inspiration-projects-ornament" aria-hidden="true"></div>
       <div class="inspiration-projects-grid">
-        <?php foreach ($cards as $index => $card) $render_card($card, $index + 1, true); ?>
+        <?php foreach ($cards as $index => $card) $render_card($card, $index + 1, false); ?>
       </div>
     </div>
   <?php elseif ('campaign' === $variant) : ?>

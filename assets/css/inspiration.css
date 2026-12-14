@@ -239,23 +239,43 @@
 .inspiration-projects-frame {
   width: 93%;
   margin: 5cqw auto 0;
-  padding: 0;
-  overflow-x: auto;
-  overflow-y: visible;
+  min-height: 117cqw;
+  padding: 9cqw 9cqw 10cqw;
+}
+
+.inspiration-projects-frame::after {
+  display: none;
+}
+
+.inspiration-projects-ornament {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  container-type: size;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.inspiration-projects-ornament::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100cqh;
+  height: 100cqw;
+  transform: translate(-50%, -50%) rotate(90deg);
+  background: var(--inspiration-frame) center / 100% 100% no-repeat;
 }
 
 .inspiration-projects-grid {
   display: grid;
-  width: 100%;
-  min-width: 843px;
-  grid-template-columns: minmax(281px, 1fr) minmax(281px, .7fr) minmax(281px, 1.55fr);
-  grid-template-rows: .8fr 1.2fr 1fr;
+  grid-template-columns: minmax(0, 1fr) minmax(0, .7fr) minmax(0, 1.55fr);
   grid-template-areas:
     "video video video"
     "poster poster skull"
     "audio tower skull";
   gap: .7em .45em;
-  align-items: stretch;
+  align-items: start;
 }
 
 .inspiration-projects .inspiration-card--1 { grid-area: poster; }
@@ -264,7 +284,7 @@
   position: relative;
   z-index: 2;
   min-width: 0;
-  margin: 0;
+  margin: .35rem .25rem .5rem;
 }
 .inspiration-projects .inspiration-card--3 { grid-area: skull; }
 .inspiration-projects .inspiration-card--4 { grid-area: audio; }
@@ -276,21 +296,13 @@
 }
 
 .inspiration-projects .inspiration-card :is(img, video) {
-  height: 100%;
-  min-width: 281px;
-  object-fit: cover;
-}
-
-.inspiration-projects .inspiration-card-visual.inspiration-framed {
-  aspect-ratio: 355 / 458;
-  padding: 9%;
+  height: auto;
 }
 
 .inspiration-projects .inspiration-card--2 video {
   aspect-ratio: 16 / 9;
   max-width: 100%;
-  height: 100%;
-  object-fit: cover;
+  object-fit: contain;
   background: #171717;
 }
 .inspiration-projects .inspiration-card--3 .inspiration-card-visual { aspect-ratio: 4 / 5; }
@@ -446,17 +458,18 @@
 
   .inspiration-projects-frame {
     width: 86.3%;
+    min-height: 111cqw;
     margin-top: 2.55cqw;
-    padding: 0;
+    padding: 8cqw 8.4cqw 10cqw;
   }
 
   .inspiration-projects-grid {
-    grid-template-columns: minmax(281px, 1fr) minmax(281px, 1.35fr) minmax(281px, 2.25fr);
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr) minmax(0, 2.25fr);
     grid-template-areas: "poster poster video" "poster poster skull" "audio tower skull";
     gap: .8cqw 1.25cqw;
   }
 
-  .inspiration-projects .inspiration-card--3 { grid-area: skull; width: 100%; justify-self: stretch; }
+  .inspiration-projects .inspiration-card--3 { grid-area: skull; width: 76%; justify-self: end; }
   .inspiration-projects .inspiration-card--3 .inspiration-card-visual { aspect-ratio: 2268 / 4032; }
 
   .inspiration-projects .inspiration-card figcaption { font-size: clamp(.8rem, 1.42cqw, 1.25rem); }
