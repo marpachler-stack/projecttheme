@@ -1954,6 +1954,24 @@
                             ]
                         },
                         {
+                            "key": "field_ins_campaign_portrait",
+                            "name": "campaign_portrait",
+                            "label": "Porträt im freien Bereich",
+                            "type": "image",
+                            "return_format": "id",
+                            "preview_size": "medium",
+                            "library": "all",
+                            "conditional_logic": [
+                                [
+                                    {
+                                        "field": "field_ins_variant",
+                                        "operator": "==",
+                                        "value": "campaign"
+                                    }
+                                ]
+                            ]
+                        },
+                        {
                             "key": "field_ins_picture_label",
                             "name": "picture_label",
                             "label": "Bildunterschrift",

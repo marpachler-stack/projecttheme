@@ -89,12 +89,29 @@ $render_card = static function ($card, $position, $framed) {
       <p class="inspiration-campaign-tagline"><?php echo esc_html(get_sub_field('tagline')); ?></p>
       <div class="inspiration-copy"><?php echo wp_kses_post(get_sub_field('body', false)); ?></div>
     </div>
-    <figure class="inspiration-party">
-      <div class="inspiration-framed">
-        <?php echo wp_get_attachment_image((int) get_sub_field('picture'), 'large', false, ['loading' => 'lazy']); ?>
-      </div>
-      <figcaption class="inspiration-paper"><?php echo esc_html(get_sub_field('picture_label')); ?></figcaption>
-    </figure>
+    <div class="inspiration-campaign-visuals">
+      <figure class="inspiration-party">
+        <div class="inspiration-framed">
+          <?php echo wp_get_attachment_image((int) get_sub_field('picture'), 'large', false, ['loading' => 'lazy']); ?>
+        </div>
+        <figcaption class="inspiration-paper"><?php echo esc_html(get_sub_field('picture_label')); ?></figcaption>
+      </figure>
+      <figure class="inspiration-campaign-portrait">
+        <?php
+        $campaign_portrait = (int) get_sub_field('campaign_portrait');
+        if ($campaign_portrait) {
+          echo wp_get_attachment_image($campaign_portrait, 'large', false, ['loading' => 'lazy']);
+        } else {
+          ?>
+          <img
+            src="<?php echo esc_url(get_theme_file_uri('/assets/images/inspiration/adventurer-portrait.png')); ?>"
+            alt="Red-haired adventurer wearing armor"
+            loading="lazy">
+          <?php
+        }
+        ?>
+      </figure>
+    </div>
   <?php endif; ?>
 
   <?php if ('recap' === $variant) :

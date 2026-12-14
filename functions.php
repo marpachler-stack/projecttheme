@@ -36,6 +36,9 @@ include( 'configure/plugins.php' );
 
 include( 'configure/legal-pages.php' );
 
+// IMPORT THE CAMPAIGN PORTRAIT INTO WORDPRESS MEDIA AND ASSIGN IT TO ACF.
+include( 'configure/inspiration-image.php' );
+
 // HOOKS ADMIN
 
 if(is_admin()) {

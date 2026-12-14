@@ -337,6 +337,35 @@
   margin: 4cqw 0 0 7.5%;
 }
 
+.inspiration-campaign-visuals {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 4cqw;
+  width: 90%;
+  margin: 4cqw auto 0;
+}
+
+.inspiration-campaign-visuals .inspiration-party {
+  width: 100%;
+  margin: 0;
+}
+
+.inspiration-campaign-portrait {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  margin: 0;
+}
+
+.inspiration-campaign-portrait img {
+  display: block;
+  width: min(88%, 28cqw);
+  height: auto;
+  object-fit: contain;
+}
+
 .inspiration-party .inspiration-framed {
   --frame-width: 100%;
   --frame-height: 100%;
@@ -489,7 +518,8 @@
 
   .inspiration-campaign-story h3 { font-size: 6.67cqw; }
   .inspiration-campaign-tagline { font-size: 1.8em; }
-  .inspiration-party { width: 56.2%; margin: 2.65cqw 0 0 7.58%; }
+  .inspiration-campaign-visuals { gap: 2cqw; width: 94%; margin-top: 2.65cqw; }
+  .inspiration-campaign-portrait img { width: 90%; }
   .inspiration-campaign .inspiration-figure { width: 58%; right: -8.2%; bottom: -4cqw; }
 
   .inspiration-recap {
