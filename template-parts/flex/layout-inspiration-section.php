@@ -116,8 +116,14 @@ $render_card = static function ($card, $position, $framed) {
 
   <?php if ('recap' === $variant) :
     $figure = (int) get_sub_field('figure');
-    if ($figure) {
-      echo wp_get_attachment_image($figure, 'large', false, ['alt' => '', 'loading' => 'lazy', 'class' => 'inspiration-figure']);
+    $recap_image_path = get_theme_file_path('/assets/images/inspiration/recap-elf.png');
+    $recap_image_hash = is_readable($recap_image_path) ? hash_file('sha256', $recap_image_path) : '';
+    $is_current_recap_image = $figure
+      && $recap_image_hash
+      && hash_equals($recap_image_hash, (string) get_post_meta($figure, '_projecttheme_inspiration_recap_elf', true));
+
+    if ($is_current_recap_image) {
+      echo wp_get_attachment_image($figure, 'large', false, ['alt' => 'Dark-haired elf archer in a fur cloak', 'loading' => 'lazy', 'class' => 'inspiration-figure']);
     } else {
       ?>
       <img
