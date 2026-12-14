@@ -183,7 +183,7 @@
   }
 
   .homepage-desktop__text {
-    max-width: 43.47cqw;
+    max-width: 100%;
     align-self: center;
     margin-top: 5cqw;
     text-align: center;
@@ -219,6 +219,16 @@
 
   .welcome-page #colophon .know-how-social img {
     width: 5.3cqw;
+  }
+}
+
+@media (max-width: 767px) {
+  .starting-page-desktop__text {
+    width: min(78%, 34rem);
+  }
+
+  .starting-page-desktop__key {
+    width: min(72cqw, 34rem);
   }
 }
 
