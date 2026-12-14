@@ -405,9 +405,11 @@
 }
 
 .inspiration-recap .inspiration-figure {
-  bottom: -1cqw;
-  left: -6%;
-  width: 39%;
+  top: 50%;
+  bottom: auto;
+  left: 27.5%;
+  width: 48%;
+  transform: translate(-50%, -50%);
 }
 
 .inspiration-card figcaption {
@@ -537,8 +539,9 @@
   }
 
   .inspiration-recap .inspiration-figure {
-    left: -2.85%;
-    bottom: -.1cqw;
+    top: 50%;
+    left: 21.5%;
     width: 39%;
+    transform: translate(-50%, -50%);
   }
 }
