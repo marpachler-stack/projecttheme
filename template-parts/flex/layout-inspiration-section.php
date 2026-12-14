@@ -105,7 +105,7 @@ $render_card = static function ($card, $position, $framed) {
           ?>
           <img
             src="<?php echo esc_url(get_theme_file_uri('/assets/images/inspiration/adventurer-portrait.png')); ?>"
-            alt="Red-haired adventurer wearing armor"
+            alt="Dark-haired elf archer in a fur cloak"
             loading="lazy">
           <?php
         }
@@ -118,6 +118,14 @@ $render_card = static function ($card, $position, $framed) {
     $figure = (int) get_sub_field('figure');
     if ($figure) {
       echo wp_get_attachment_image($figure, 'large', false, ['alt' => '', 'loading' => 'lazy', 'class' => 'inspiration-figure']);
+    } else {
+      ?>
+      <img
+        class="inspiration-figure"
+        src="<?php echo esc_url(get_theme_file_uri('/assets/images/inspiration/recap-elf.png')); ?>"
+        alt="Dark-haired elf archer in a fur cloak"
+        loading="lazy">
+      <?php
     }
   endif; ?>
 </section>
