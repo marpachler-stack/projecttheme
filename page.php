@@ -30,6 +30,7 @@ if (is_page('about-us')) {
 if (is_page(['privacy-policy', 'legal-notice'])) {
   $page_args['know_how'] = true;
   $page_args['active'] = 'legal';
+  $page_args['legal_page'] = true;
 }
 get_header(null, $page_args); ?>
 

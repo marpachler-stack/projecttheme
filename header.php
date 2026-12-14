@@ -10,7 +10,7 @@
 
 <?php
 $design_classes = [];
-foreach (['welcome_design' => 'welcome-page', 'know_how' => 'know-how-page', 'starting_design' => 'starting-page', 'equipment_design' => 'equipment-page', 'inspiration_design' => 'inspiration-page'] as $argument => $class) {
+foreach (['welcome_design' => 'welcome-page', 'know_how' => 'know-how-page', 'starting_design' => 'starting-page', 'equipment_design' => 'equipment-page', 'inspiration_design' => 'inspiration-page', 'legal_page' => 'legal-page'] as $argument => $class) {
   if (!empty($args[$argument])) {
     $design_classes[] = $class;
   }
