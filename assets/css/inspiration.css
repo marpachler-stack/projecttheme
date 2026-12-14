@@ -239,39 +239,14 @@
 .inspiration-projects-frame {
   width: 93%;
   margin: 5cqw auto 0;
-  height: 117cqw;
   padding: 0;
   overflow-x: auto;
-  overflow-y: hidden;
-}
-
-.inspiration-projects-frame::after {
-  display: none;
-}
-
-.inspiration-projects-ornament {
-  position: absolute;
-  z-index: 1;
-  inset: 0;
-  container-type: size;
-  overflow: hidden;
-  pointer-events: none;
-}
-
-.inspiration-projects-ornament::before {
-  content: "";
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  width: 100cqh;
-  height: 100cqw;
-  transform: translate(-50%, -50%) rotate(90deg);
-  background: var(--inspiration-frame) center / 100% 100% no-repeat;
+  overflow-y: visible;
 }
 
 .inspiration-projects-grid {
   display: grid;
-  height: 100%;
+  width: 100%;
   min-width: 843px;
   grid-template-columns: minmax(281px, 1fr) minmax(281px, .7fr) minmax(281px, 1.55fr);
   grid-template-rows: .8fr 1.2fr 1fr;
@@ -304,6 +279,11 @@
   height: 100%;
   min-width: 281px;
   object-fit: cover;
+}
+
+.inspiration-projects .inspiration-card-visual.inspiration-framed {
+  aspect-ratio: 355 / 458;
+  padding: 9%;
 }
 
 .inspiration-projects .inspiration-card--2 video {
@@ -466,7 +446,6 @@
 
   .inspiration-projects-frame {
     width: 86.3%;
-    height: 111cqw;
     margin-top: 2.55cqw;
     padding: 0;
   }
