@@ -239,10 +239,6 @@
 }
 
 .inspiration-characters .inspiration-gallery-group:first-child .inspiration-card--3 .inspiration-card-visual {
-  transform: translateX(-0.5cm);
-}
-
-.inspiration-characters .inspiration-gallery-group:first-child .inspiration-card--3 .inspiration-card-visual {
   padding: 12% 15% 15%;
 }
 
