@@ -14,17 +14,16 @@ function projecttheme_create_legal_pages() {
 		'legal-notice' => array(
 			'title'   => 'Legal Notice',
 			'content' => <<<'HTML'
-<p><strong>Draft:</strong> Add the city and country and applicable image and content credits before publishing.</p>
 <h2>Media owner and responsible for the website</h2>
-<p>Marie-Christine Pachler<br>Gallmeyergasse 15/15, [city, country]</p>
+<p>Marie-Christine Pachler<br>Graz, Austria</p>
 <h2>Contact</h2>
-<p>Email: <a href="mailto:marie.pachler@gmail.com">marie.pachler@gmail.com</a></p>
+<p><a href="mailto:marie.pachler@edu.fh-joanneum.at">marie.pachler@edu.fh-joanneum.at</a></p>
 <h2>About this website</h2>
-<p>This website was created as part of the course “Web Design &amp; Development” at FH JOANNEUM during the winter semester 2026/27. It is a non-commercial student project created for educational purposes only.</p>
+<p>This website was created as part of the course “Web Design &amp; Development” at FH JOANNEUM during the winter semester 2026/27.</p>
+<p>It is a non-commercial student project created for educational purposes only.</p>
 <p>The company, brand, products and services presented on this website are fictional. No actual commercial activities, purchases or bookings are offered.</p>
 <h2>Image and content credits</h2>
-<p>[List sources, authors and licenses of third-party images and other content, where applicable.]</p>
-<p><em>Last updated: 9 December 2026</em></p>
+<p>All images are from <a href="https://pixabay.com/" rel="noopener">Pixabay</a>.</p>
 HTML,
 		),
 		'privacy-policy' => array(
