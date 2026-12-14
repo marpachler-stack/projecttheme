@@ -1,0 +1,57 @@
+/* Mobile refinements shared by the theme's page layouts. */
+@media (max-width: 767px) {
+  .site-header {
+    min-height: 64px;
+    padding-block: .25rem;
+  }
+
+  .site-header + .site-content {
+    padding-top: 64px;
+  }
+
+  .site-content .rte img,
+  .site-content video,
+  .site-content iframe {
+    max-width: 100%;
+  }
+
+  .site-content .rte,
+  .site-content .accordion-body,
+  .site-content .tab-pane {
+    overflow-wrap: anywhere;
+  }
+
+  .site-content .rte table,
+  .site-content .tab-pane table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+  }
+
+  .site-content .nav-tabs {
+    flex-wrap: nowrap;
+    max-width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scrollbar-width: thin;
+  }
+
+  .site-content .nav-tabs .nav-link {
+    white-space: nowrap;
+  }
+
+  .site-content pre {
+    max-width: 100%;
+    overflow-x: auto;
+  }
+
+  .footer-content {
+    padding: 2rem 1rem;
+    text-align: center;
+  }
+
+  .footer-legal-links {
+    justify-content: center;
+    font-size: .9rem;
+  }
+}
