@@ -237,7 +237,9 @@
 }
 
 .know-how-races .know-how-note {
-  margin: 3cqw 0 0;
+	margin: 3cqw 0 0 !important;
+	padding-left: 0 !important;
+	text-indent: 0 !important;
 }
 
 .know-how-races-art {
