@@ -19,6 +19,17 @@
   font: var(--copy-size)/1.53 Optima, "Candara", serif;
 }
 
+.legal-page #main {
+  padding-bottom: max(10cqw, 7rem);
+}
+
+.legal-page #colophon {
+  position: fixed !important;
+  inset-inline: 0;
+  bottom: 0 !important;
+  z-index: 1001;
+}
+
 .know-how {
   padding: 11.6cqw 0 9cqw;
 }
