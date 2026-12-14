@@ -33,6 +33,10 @@
   flex: 1 0 auto;
 }
 
+.site > #colophon {
+  margin-top: auto;
+}
+
 .project-skip-link:focus {
   position: fixed;
   z-index: 1100;
