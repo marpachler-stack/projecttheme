@@ -27,6 +27,7 @@ if (! empty($footer_menus['menu-footer'])) {
   <?php if ($contact_email) : ?>
     <a class="know-how-email" href="<?php echo esc_url('mailto:' . $contact_email); ?>"><?php echo esc_html($contact_email); ?></a>
   <?php endif; ?>
+  <a class="footer-legal-link footer-legal-link--left" href="<?php echo esc_url(home_url('/privacy-policy/')); ?>">Privacy policy</a>
   <a class="know-how-footer-home" href="<?php echo esc_url(home_url('/')); ?>">
     <img src="<?php echo esc_url(get_theme_file_uri($dark ? '/assets/images/inspiration/footer-dragon.webp' : '/assets/images/know-how/footer-mark.png')); ?>" alt="Home">
   </a>
@@ -47,8 +48,5 @@ if (! empty($footer_menus['menu-footer'])) {
       <?php endif; ?>
     <?php endforeach; ?>
   </div>
-  <nav class="footer-legal-links" aria-label="Legal information">
-    <a href="<?php echo esc_url(home_url('/privacy-policy/')); ?>">Privacy policy</a>
-    <a href="<?php echo esc_url(home_url('/legal-notice/')); ?>">Legal notice</a>
-  </nav>
+  <a class="footer-legal-link footer-legal-link--right" href="<?php echo esc_url(home_url('/legal-notice/')); ?>">Legal notice</a>
 </footer>
