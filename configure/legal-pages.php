@@ -99,15 +99,13 @@ HTML,
 		$content_hash = hash( 'sha256', $page['content'] );
 
 		if ( $existing ) {
-			if ( 'draft' !== $existing->post_status ) {
-				continue;
-			}
-
 			$managed_hash = get_post_meta( $existing->ID, '_projecttheme_legal_page_hash', true );
 			$current_hash = hash( 'sha256', $existing->post_content );
+			$is_empty_page = '' === trim( (string) $existing->post_content );
 
-			// Adopt an existing draft once; later, only sync it if it is unchanged.
-			if ( $managed_hash && ! hash_equals( $managed_hash, $current_hash ) ) {
+			// Keep manually edited pages intact, but seed empty pages and sync
+			// managed pages whose content has not been edited in WordPress.
+			if ( ! $is_empty_page && ( ! $managed_hash || ! hash_equals( $managed_hash, $current_hash ) ) ) {
 				continue;
 			}
 
@@ -141,4 +139,4 @@ HTML,
 		}
 	}
 }
-add_action( 'admin_init', 'projecttheme_create_legal_pages' );
+add_action( 'init', 'projecttheme_create_legal_pages' );
