@@ -27,3 +27,22 @@ footer .footer-content {
 .footer-logo img {
   filter: brightness(0) invert(1);
 }
+
+.footer-legal-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.25rem;
+  font-family: var(--theme-font-family);
+  font-size: 1rem;
+}
+
+.footer-legal-links a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.footer-legal-links a:hover,
+.footer-legal-links a:focus-visible {
+  color: var(--theme-color-primary);
+}

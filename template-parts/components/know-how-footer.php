@@ -47,4 +47,8 @@ if (! empty($footer_menus['menu-footer'])) {
       <?php endif; ?>
     <?php endforeach; ?>
   </div>
+  <nav class="footer-legal-links" aria-label="Legal information">
+    <a href="<?php echo esc_url(home_url('/privacy-policy/')); ?>">Privacy policy</a>
+    <a href="<?php echo esc_url(home_url('/legal-notice/')); ?>">Legal notice</a>
+  </nav>
 </footer>

@@ -17,6 +17,10 @@
       <?php wp_nav_menu( array( 'theme_location' => 'menu-footer', 'menu_id' => 'menu-footer' ) ); ?>
       <div class="footer-text">
         <p> &copy; Tanja Kobler</p>
+        <nav class="footer-legal-links" aria-label="Legal information">
+          <a href="<?php echo esc_url( home_url( '/privacy-policy/' ) ); ?>">Privacy policy</a>
+          <a href="<?php echo esc_url( home_url( '/legal-notice/' ) ); ?>">Legal notice</a>
+        </nav>
       </div>
     </div>
   </footer><!-- #colophon -->
