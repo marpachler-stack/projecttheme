@@ -232,13 +232,13 @@
 
 .inspiration-characters .inspiration-card figcaption { margin-inline: auto; }
 
-.inspiration-characters .inspiration-card-visual,
-.inspiration-characters .inspiration-card figcaption {
+.inspiration-characters .inspiration-gallery-group:first-child .inspiration-card--3 .inspiration-card-visual,
+.inspiration-characters .inspiration-gallery-group:first-child .inspiration-card--3 figcaption {
   width: 82%;
   margin-inline: auto;
 }
 
-.inspiration-characters .inspiration-card-visual {
+.inspiration-characters .inspiration-gallery-group:first-child .inspiration-card--3 .inspiration-card-visual {
   transform: translateX(-0.5cm);
 }
 
