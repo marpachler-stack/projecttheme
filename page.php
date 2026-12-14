@@ -25,6 +25,12 @@ if (is_page('about-us')) {
     $page_args['contact_email'] = get_post_meta($page_id, 'page_modules_' . $welcome_index . '_contact_email', true);
   }
 }
+// Legal pages use the same icon navigation and illustrated footer as the
+// site's Know How pages, while keeping their own regular page content.
+if (is_page(['privacy-policy', 'legal-notice'])) {
+  $page_args['know_how'] = true;
+  $page_args['active'] = 'legal';
+}
 get_header(null, $page_args); ?>
 
 <main id="main" class="site-main">

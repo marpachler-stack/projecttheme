@@ -23,7 +23,7 @@ foreach (['welcome_design' => 'welcome-page', 'know_how' => 'know-how-page', 'st
 
   <?php if ( ! empty( $args['know_how'] ) || ! empty( $args['welcome_design'] ) || ! empty($args['equipment_design']) || ! empty($args['inspiration_design']) ) : ?>
     <?php
-    $active = 'know-how';
+    $active = $args['active'] ?? 'know-how';
     foreach (['equipment_design' => 'equipment', 'welcome_design' => 'home', 'inspiration_design' => 'inspiration'] as $argument => $item) {
       if (!empty($args[$argument])) $active = $item;
     }
