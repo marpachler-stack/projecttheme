@@ -37,6 +37,12 @@
   margin-top: auto;
 }
 
+#page > #colophon {
+  width: 100vw;
+  max-width: none;
+  margin-inline: calc(50% - 50vw);
+}
+
 .project-skip-link:focus {
   position: fixed;
   z-index: 1100;
